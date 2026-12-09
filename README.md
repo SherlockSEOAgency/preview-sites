@@ -24,3 +24,10 @@ Static HTML previews for Sherlock client presentations.
 - `styleathome-demo/` -> styleathome-demo.preview.sherlockseo.com (Style at Home: .eu-portaal + .be-landensite + /snelheid/; statisch, noindex, geen trackers; echte teksten/beelden van styleathome.be/.eu/.es per 5/11/2026)
 - `ck-design-variants/` -> ck-design.preview.sherlockseo.com (index) + ck-design-{a,b,c,d}.preview.sherlockseo.com: CK Service home + dienstpagina in vier ontwerprichtingen (Sherlock-presets craft/professional/warm/modern; engine direction.css verbatim; één Coolify-app met vijf hostnamen, `build.py` genereert vanuit `design_direction.py`; knoppen inert, noindex)
 - `sherlockseo-bewijs/` -> sherlockseo-bewijs.preview.sherlockseo.com (concept volledige site 'Eerst het bewijs', 23/11/2026; build in mcp-audit-platform .sherlock-site/build.py; formulieren inert, noindex)
+
+## Uitrollen
+
+`main` is wat live staat. Het script `preview-sync` op de Hermes-box vergelijkt elke 10 minuten
+de live pagina van elke map met `origin/main` en rolt zelf uit wat afwijkt (één build tegelijk).
+Een merge naar `main` is dus binnen ongeveer 10 minuten live: geen werkitem, geen grant en geen
+handmatige Coolify-deploy nodig. Een nieuwe map heeft wel eerst een Coolify-app nodig.
