@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Sitemap indienen bij google — Sherlock SEO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;700;900&amp;display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0f172a;--brand-text:#0f172a;--accent:#2563eb;--ink:#0f172a;--bg:#ffffff;
+--fh:"Sofia Sans", system-ui, sans-serif;--fb:system-ui, -apple-system, "Segoe UI", sans-serif;--mut:#64748b;--line:#e2e8f0;--soft:#f8fafc;}
+*{box-sizing:border-box;}
+body{margin:0;font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;}
+h1,h2,h3{font-family:var(--fh);line-height:1.1;color:var(--brand-text);}
+h1{font-size:clamp(34px,5vw,58px);margin:.2em 0;}
+h2{font-size:clamp(24px,3vw,34px);}
+a{color:var(--brand-text);}
+main{max-width:1080px;margin:0 auto;padding:0 24px;}
+section,header.page-head{padding:34px 0;border-bottom:1px solid var(--line);}
+/* toggle contract */
+/* 3-state visibility: SITE=clean · STRATEGY=+reasoning · PERFORMANCE=+measured */
+body.site-mode [data-sb="strategy"]{display:none !important;}
+body.site-mode [data-sb="performance"]{display:none !important;}
+body:not(.perf-mode) [data-sb="performance"]{display:none !important;}
+body.perf-mode [data-sb="strategy"]{display:none !important;}
+#sherlock-mode-toggle{position:fixed;top:12px;right:14px;z-index:2147483000;
+display:inline-flex;gap:2px;padding:3px;background:#0f172a;border-radius:999px;
+box-shadow:0 6px 22px rgba(0,0,0,.28);}
+#sherlock-mode-toggle button{appearance:none;cursor:pointer;border:0;border-radius:999px;
+padding:7px 13px;font:600 12px/1 var(--fb);color:#cbd5e1;background:transparent;}
+#sherlock-mode-toggle button.active{color:var(--brand-text);background:var(--accent);}
+/* nav */
+.topnav{display:flex;align-items:center;gap:16px;max-width:1080px;margin:0 auto;
+padding:12px 24px;flex-wrap:wrap;}
+.topnav .logo{font-family:var(--fh);font-weight:800;font-size:20px;color:var(--brand-text);
+text-decoration:none;display:inline-flex;align-items:center;}
+.topnav .logo-img{max-height:40px;width:auto;max-width:200px;object-fit:contain;}
+.hero.hero-split{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;}
+@media(max-width:760px){.hero.hero-split{grid-template-columns:1fr;}}
+.navwrap{flex:1;min-width:0;}
+.navlinks{display:flex;gap:18px;overflow-x:auto;padding-bottom:2px;
+scrollbar-width:thin;-webkit-overflow-scrolling:touch;}
+.navlinks a{text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;
+white-space:nowrap;}
+.navlinks a.on{color:var(--accent);}
+/* fixed toggle needs headroom so it never overlaps the CTA */
+.topnav{padding-right:280px;}
+.blk.faq .faq-item{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0;}
+.blk.faq summary{cursor:pointer;font-weight:600;color:var(--brand-text);}
+.blk.faq .faq-a{margin-top:8px;color:var(--mut);}
+/* page-type sections */
+.blk.section p{max-width:68ch;}
+.blk.section .ticks{margin-top:12px;}
+.blk.proof-callout{background:var(--soft);border-left:4px solid var(--accent);
+border-radius:0 12px 12px 0;padding:20px 24px;}
+.steps{list-style:none;counter-reset:s;padding:0;display:grid;gap:14px;margin-top:12px;}
+.steps li{display:flex;gap:14px;align-items:flex-start;}
+.steps .step-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);
+color:var(--brand-text);font-weight:800;display:flex;align-items:center;justify-content:center;
+font-size:14px;}
+/* homepage conversion primitives */
+.btn-outline{background:transparent;border:2px solid var(--line);color:var(--brand-text);
+margin-left:10px;}
+.hp.trust{padding:16px 0;}
+.trust-bar{display:flex;flex-wrap:wrap;gap:10px;}
+.trust-chip{background:var(--soft);border:1px solid var(--line);border-radius:999px;
+padding:8px 16px;font-weight:600;font-size:14px;color:var(--brand-text);}
+.statrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:20px;
+text-align:center;}
+.stat-n{font-family:var(--fh);font-size:clamp(30px,4vw,46px);font-weight:800;color:var(--accent);line-height:1;}
+.stat-l{margin-top:6px;color:var(--mut);font-size:14px;}
+.usp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;}
+.usp-card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:22px;}
+.usp-card h3{margin:0 0 8px;font-size:18px;}
+.usp-card p{margin:0;color:var(--mut);font-size:15px;}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+.case-card{border:1px solid var(--line);border-radius:14px;padding:20px;border-left:4px solid var(--accent);}
+.case-card h3{margin:0 0 8px;font-size:17px;}
+.case-card p{margin:0;color:var(--mut);font-size:14px;}
+.cert-row{display:flex;flex-wrap:wrap;gap:12px;}
+.cert-chip{color:#047857;font-weight:700;font-size:14px;background:#ecfdf5;
+border-radius:8px;padding:6px 14px;}
+.hp.ctaband{border-bottom:0;}
+.cta-band{background:var(--primary);color:#fff;border-radius:18px;padding:40px 32px;text-align:center;}
+.cta-band h2{color:#fff;margin:0 0 8px;}
+.cta-band p{color:#cbd5e1;max-width:52ch;margin:0 auto 18px;}
+.all-svc{display:inline-block;margin-top:16px;}
+.hp.location .areas{color:var(--mut);font-size:14px;}
+/* concise per-page lens (STRATEGY) — not a metadata dump */
+.page-lens{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;
+background:#f5f3ff;border:1px solid #ddd6fe;border-left:4px solid #6d28d9;
+border-radius:10px;padding:12px 16px;margin:14px 0;font-size:13px;}
+.pl-tag{font-weight:800;color:#6d28d9;}
+.pl-why{color:var(--ink);}
+.pl-chips{display:flex;flex-wrap:wrap;gap:8px;width:100%;}
+.pl-chip{background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:4px 10px;color:var(--mut);}
+.pl-chip b{color:var(--brand-text);font-weight:700;}
+.pl-more{margin-left:auto;color:#6d28d9;font-weight:700;text-decoration:none;}
+/* homepage Strategy-Story lead (STRATEGY) */
+.story-lead{background:linear-gradient(135deg,#4c1d95,#6d28d9);color:#fff;border-radius:18px;
+padding:28px 30px;margin:16px 0;}
+.sl-head{text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:800;color:#c4b5fd;}
+.sl-thesis{color:#fff;font-size:clamp(20px,2.6vw,30px);margin:8px 0 18px;max-width:26ch;}
+.sl-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;}
+.sl-card{background:rgba(255,255,255,.1);border-radius:12px;padding:14px;}
+.sl-n{font-family:var(--fh);font-weight:900;font-size:26px;color:#fff;line-height:1;}
+.sl-l{color:#ddd6fe;font-size:13px;margin-top:6px;}
+.sl-door{display:inline-block;margin-top:18px;color:#fff;font-weight:800;text-decoration:underline;}
+.prov-wrap{display:block;margin:2px 0 8px;}
+.prov{display:inline-block;font-size:11px;letter-spacing:.03em;text-transform:uppercase;
+color:var(--mut);background:#eef2ff;border-radius:6px;padding:2px 8px;}
+/* hero image (media-aware) */
+.hero-media img,.page-media img{width:100%;max-width:100%;border-radius:16px;
+display:block;object-fit:cover;max-height:380px;}
+.page-head .page-media{margin-top:18px;}
+.btn{display:inline-block;text-decoration:none;border-radius:10px;padding:11px 18px;
+font-weight:700;font-size:14px;}
+.btn-primary{background:var(--accent);color:#ffffff;}
+.btn-lg{padding:14px 24px;font-size:16px;}
+/* hypothesis bar (chrome — survives the SITE toggle) */
+.hypothesis-banner{background:#fef3c7;color:#78350f;font-size:13px;text-align:center;
+padding:8px 16px;border-bottom:1px solid #f59e0b;}
+/* preview banner (strategy) */
+.preview-banner{background:var(--primary);color:#e2e8f0;font-size:13px;text-align:center;
+padding:9px 16px;}
+.preview-banner strong{color:#fff;}
+/* hero */
+.hero h1{max-width:16ch;}
+.hero-eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;
+font-weight:700;color:var(--accent);}
+.hero-sub,.lede{font-size:18px;color:var(--mut);max-width:60ch;}
+.hero-actions{margin-top:18px;}
+/* services grid */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;
+margin-top:8px;}
+.svc-card{display:block;border:1px solid var(--line);border-radius:14px;padding:20px;
+text-decoration:none;color:inherit;background:var(--soft);transition:.15s;}
+.svc-card:hover{border-color:var(--accent);transform:translateY(-2px);}
+.svc-card h3{margin:0 0 6px;}
+.svc-card p{color:var(--mut);font-size:14px;margin:0 0 10px;}
+.svc-go{color:var(--accent);font-weight:700;font-size:14px;}
+/* lists / proof / kpis */
+.ticks{list-style:none;padding:0;display:grid;gap:8px;}
+.ticks li{padding-left:26px;position:relative;}
+.ticks li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800;}
+.proofbar{list-style:none;display:flex;gap:26px;flex-wrap:wrap;padding:0;margin:0;
+color:var(--mut);font-weight:600;font-size:14px;}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px;}
+.kpi-n{font-family:var(--fh);font-size:32px;color:var(--accent);font-weight:800;}
+.kpi-l{font-size:13px;color:var(--mut);}
+/* strategy annotations */
+.an-stack{display:grid;gap:10px;padding:18px 0;}
+.an-stack-trailing{border-top:1px solid var(--line);margin-top:10px;}
+.an-stack-h{font-size:20px;margin:6px 0 2px;}
+.annotation{border-left:3px solid var(--accent);background:#f0f9ff;border-radius:0 10px 10px 0;
+padding:12px 16px;}
+.an-tag{display:inline-block;font-weight:800;font-size:11px;letter-spacing:.04em;
+text-transform:uppercase;color:var(--brand-text);}
+.an-good .an-tag,.an-tag.an-good{color:#047857;}
+.an-warn .an-tag,.an-tag.an-warn{color:#b45309;}
+.an-tx{margin-top:4px;}
+.an-ev{margin-top:6px;font-size:13px;color:var(--mut);font-style:italic;}
+/* PERFORMANCE overlay — the real measured baseline (or an honest empty state) */
+.perf{border:1px solid #bae6fd;background:#f0f9ff;border-radius:16px;padding:20px 22px;margin:14px 0 8px;}
+.perf-nobaseline{border-style:dashed;background:#f8fafc;}
+.perf-head{font-weight:800;color:#0369a1;font-size:15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.perf-tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;
+color:#0369a1;background:#e0f2fe;border-radius:999px;padding:2px 10px;}
+.perf-lineage{margin-top:6px;font-size:13.5px;color:#334155;}
+.perf-msg{margin-top:8px;font-size:14px;color:#475569;}
+.perf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px;}
+.perf-src{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;}
+.perf-empty{background:#f8fafc;}
+.perf-src-h{font-weight:800;color:var(--ink);font-size:13px;display:flex;align-items:center;gap:8px;}
+.perf-state{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;
+border-radius:999px;padding:2px 8px;}
+.s-observed{background:#dcfce7;color:#166534;}
+.s-stale{background:#fef9c3;color:#854d0e;}
+.s-no_data{background:#f1f5f9;color:#64748b;}
+.s-not_connected{background:#f1f5f9;color:#64748b;}
+.s-not_yet_measured{background:#ede9fe;color:#6d28d9;}
+.s-not_applicable{background:#f1f5f9;color:#94a3b8;}
+.s-linked_no_read{background:#fef3c7;color:#92400e;}
+.perf-metrics{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;}
+.pm-n{font-family:var(--fh);font-size:20px;font-weight:800;color:#0369a1;line-height:1;}
+.pm-l{font-size:11px;color:var(--mut);margin-top:2px;}
+.perf-tq{margin-top:10px;font-size:12.5px;color:#475569;}
+.perf-fresh{margin-top:8px;font-size:11px;color:#94a3b8;font-style:italic;}
+.perf-msg{font-size:13.5px;color:#64748b;}
+.strategy-panel{background:#f0f9ff;border:1px solid #bae6fd;border-radius:16px;
+padding:22px;margin-top:22px;}
+.sp-h{margin-top:0;}
+/* footer */
+.sitefoot{max-width:1080px;margin:0 auto;padding:34px 24px;display:grid;gap:10px;
+color:var(--mut);font-size:14px;border-top:2px solid var(--primary);border-bottom:0;}
+.foot-brand{font-family:var(--fh);font-weight:800;font-size:18px;color:var(--brand-text);}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap;}
+.foot-links a{color:var(--ink);text-decoration:none;}
+/* gallery — the client's own material */
+/* the INNER grid is .gal-grid, never .gallery: the <section> carries
+   class="blk gallery", so a `.gallery` grid rule would lay out the section
+   itself and squeeze every photo into one cell beside the heading. */
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;}
+.gal-grid figure{margin:0;}
+.gal-grid img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block;
+background:var(--soft);}
+.gal-grid figcaption{font-size:13px;color:var(--mut);margin-top:6px;}
+.gal-audio{grid-column:1/-1;}
+.gal-audio audio{width:100%;}
+/* proposal — visibly not yet a fact */
+.blk.proposal{background:#fffbeb;border:1px dashed #f59e0b;border-radius:14px;
+padding:18px 20px;margin:14px 0;}
+/* two proposal blocks in a row must read as two, not one long box */
+.blk.proposal + .blk.proposal{margin-top:0;}
+.prop-tag{display:inline-block;font-weight:800;font-size:11px;letter-spacing:.04em;
+text-transform:uppercase;color:#b45309;}
+.prop-list{margin:10px 0 0;padding-left:20px;}
+.prop-list li{margin:4px 0;}
+/* client confirmation chrome */
+.client-confirm{position:sticky;top:0;z-index:2147482000;background:var(--primary);
+color:#e2e8f0;padding:14px 24px;box-shadow:0 8px 24px rgba(0,0,0,.18);}
+.cc-head{max-width:1080px;margin:0 auto;padding-right:150px;}
+.cc-line{font-size:15px;margin:2px 0;}
+.cc-line b{color:#fff;font-weight:700;}
+.cc-when{color:#94a3b8;font-size:13px;}
+.cc-note{color:#fcd34d;font-size:13px;margin-top:4px;}
+.cc-form{max-width:1080px;margin:10px auto 0;display:grid;gap:8px;}
+.cc-form textarea{width:100%;border-radius:10px;border:1px solid #475569;padding:9px 12px;
+font:400 14px/1.5 var(--fb);resize:vertical;}
+.cc-buttons{display:flex;gap:10px;flex-wrap:wrap;}
+.cc-form button{appearance:none;cursor:pointer;border:0;border-radius:999px;
+padding:11px 22px;font:700 14px/1 var(--fb);}
+.cc-ok{background:var(--accent);color:var(--brand-text);}
+.cc-no{background:transparent;color:#e2e8f0;border:1px solid #64748b !important;}
+.cc-done{max-width:1080px;margin:8px auto 0;color:#6ee7b7;font-weight:700;}
+.cc-hist{max-width:1080px;margin:10px auto 0;border-top:1px solid #334155;padding-top:8px;}
+.cc-hist-h{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#94a3b8;}
+.cc-hist ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px;}
+.cc-hist-tag{font-weight:700;color:#fcd34d;font-size:13px;}
+.cc-hist-at{color:#94a3b8;font-size:12px;margin-left:8px;}
+.cc-hist-msg{font-size:14px;color:#cbd5e1;}
+@media(max-width:760px){
+/* At phone width the fixed toggle sits ON whatever is pinned to the top of the
+   page — today the preview banner, and on a page the client must answer, his
+   confirmation bar. There is no padding that clears it in both modes, because
+   the banner is hidden in SITE and the bar is not. So at this width the toggle
+   moves out of the top band entirely. */
+#sherlock-mode-toggle{position:static;order:-1;margin:0 auto 4px;box-shadow:none;}
+.topnav{padding-right:16px;padding-left:16px;}
+.navcta{flex-basis:100%;}
+.client-confirm{padding:12px 16px;}
+.cc-head{padding-right:0;}
+.cc-line{font-size:14px;}
+.cc-buttons button{flex:1;}
+.gal-grid img{height:160px;}
+}
+#sherlock-dossier-btn{border-left:1px solid rgba(255,255,255,.25) !important;border-radius:0 999px 999px 0 !important;}
+@media print{#sherlock-mode-toggle,#sherlock-overlay{display:none;}}
+/* lead form */
+.lead-form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;max-width:720px;margin-top:12px;}
+.lead-form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px;color:var(--ink);}
+.lead-form label:nth-of-type(4){grid-column:1/-1;}
+.lead-form input,.lead-form textarea{font:400 15px/1.4 var(--fb);color:var(--ink);background:var(--bg);
+border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%;}
+.lead-form textarea{min-height:120px;resize:vertical;}
+.lead-form input:focus,.lead-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.lead-form button{grid-column:1/-1;justify-self:start;appearance:none;border:0;cursor:pointer;
+border-radius:10px;padding:13px 24px;font:700 15px/1 var(--fb);background:var(--accent);color:#ffffff;}
+@media(max-width:760px){.lead-form{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div data-sb="strategy" class="hypothesis-banner"><strong>Hypothese-preview — niet goedgekeurd.</strong> 292 van 292 pagina's volgen uit voorgestelde beslissingen die nog niemand goedkeurde.</div><div data-sb="strategy" class="preview-banner">◈ <strong>Sherlock strategie-preview</strong> — sherlockseo.com · <em>voorgestelde site; schakel naar Site voor de klant-weergave</em></div>
+<nav class="topnav"><a data-sb="site" class="logo"><span class="brandmark">Sherlock SEO</span></a><div data-sb="site" class="navwrap"><div class="navlinks"><a href="/nl/privacyverklaring/">Privacyverklaring</a><a href="/nl/sitemap/">Sitemap</a><a href="/nl/digitale-marketing-audits/">Digitale Marketing Audit</a><a href="/nl/case-study/">Case Studies</a><a href="/nl/hulp-met-digitale-marketing/">Hulp met digitale marketing</a><a href="/nl/het-team/">Sherlock Performance Marketing Team</a></div></div><div data-sb="chrome" class="mode-toggle" id="sherlock-mode-toggle" role="group" aria-label="Preview mode"><button type="button" data-mode="site" onclick="sherlockSetMode('site')">Site</button><button type="button" data-mode="strategy" class="active" onclick="sherlockSetMode('strategy')">◈ Strategie</button><button type="button" data-mode="performance" onclick="sherlockSetMode('performance')">Prestatie</button><button type="button" id="sherlock-dossier-btn" onclick="sherlockToggleDossier()">◈ Dossier</button></div><div data-sb="site" class="navcta"><a class="btn btn-primary" href="/contact/">Neem contact op</a></div></nav>
+<main><aside data-sb="performance" class="perf perf-nobaseline"><div class='perf-head'>◈ Prestatie <span class='perf-state s-not_yet_measured'>nog niet gemeten</span></div><div class='perf-msg'>Deze pagina bestaat nog niet op de live site. Na publicatie start Sherlock de baseline voor organische zichtbaarheid, landing-page-gedrag en conversies — geen verzonnen cijfers tot er echt gemeten is.</div></aside><div data-sb="strategy" class="an-stack"><aside data-sb="strategy" class="annotation"><span class='an-tag an-new'>✨ CREATE_NEW</span><div class='an-tx'>Nieuwe pagina uit de voorgestelde IA — bestaat nog niet live.</div><div class='an-ev'>Learn what an XML sitemap is and how to submit it to Google. No page in &#x27;nl&#x27; answers it. No Dutch page explains XML sitemaps.</div></aside></div><header data-sb="site" class="page-head"><div class='page-eyebrow'>Aanbod</div><h1>Sitemap indienen bij google</h1></header><section data-sb="site" class="blk cta"><a class="btn btn-primary btn-lg" href="/contact/">Neem contact op</a></section><section data-sb="site" class="blk form"><h2>Laat je gegevens achter</h2><form class='lead-form' method='post'><label>Naam *<input type='text' name='name' placeholder='Je naam' required></label><label>Telefoon *<input type='tel' name='phone' placeholder='Je telefoonnummer' required></label><label>E-mailadres *<input type='email' name='email' placeholder='jij@voorbeeld.be' required></label><label>Waarover gaat het?<textarea name='message' placeholder='Vertel kort waarmee we je kunnen helpen'></textarea></label><input type='hidden' name='gclid'><input type='hidden' name='utm_source'><input type='hidden' name='utm_medium'><input type='hidden' name='utm_campaign'><input type='hidden' name='utm_term'><input type='hidden' name='utm_content'><button type='submit'>Verstuur</button></form></section></main>
+<footer data-sb="site" class="sitefoot"><div class='foot-brand'>Sherlock SEO</div><div class='foot-links'><a href="/contact/">Contact</a></div><div class='foot-contact'></div></footer>
+<script id="sherlock-toggle-js">
+(function(){
+  var MODES={site:1,strategy:1,performance:1};
+  window.sherlockSetMode=function(mode){
+    if(!MODES[mode])mode='strategy';
+    document.body.classList.toggle('site-mode',mode==='site');
+    document.body.classList.toggle('perf-mode',mode==='performance');
+    var c=document.getElementById('sherlock-mode-toggle');
+    if(c){c.querySelectorAll('button[data-mode]').forEach(function(b){
+      b.classList.toggle('active',b.getAttribute('data-mode')===mode);});}
+    try{sessionStorage.setItem('sherlockMode',mode);}catch(e){}
+    try{if(location.hash!=='#dossier')history.replaceState(null,'','#'+mode);}catch(e){}
+  };
+  // Deep link (#strategy | #performance | #site) beats the remembered mode.
+  var h=(location.hash||'').slice(1);
+  var s='strategy';try{s=sessionStorage.getItem('sherlockMode')||'strategy';}catch(e){}
+  window.sherlockSetMode(MODES[h]?h:s);
+  window.addEventListener('hashchange',function(){var m=(location.hash||'').slice(1);if(MODES[m])window.sherlockSetMode(m);});
+})();
+</script><aside data-sb="chrome" class="dossier" id="sherlock-overlay" hidden data-site="site_sherlock-seo" data-slug="nl/academie/xml-sitemap-indienen-bij-google" data-api="https://mcp-audit-platform-production.up.railway.app" aria-label="Dossier"></aside><script id="sherlock-overlay-js">/* Sherlock client-view overlay. The overlay PROJECTS the client door; it never computes:
+   every number/label is rendered as the server sent it. No framework, no innerHTML with data.
+   ONE file, three hosts: inlined into static previews (renderer), loaded by every Watson site from
+   the backend (/static/sherlock-overlay.js). The host is told only WHICH site/page, never WHAT to show.
+   Mount, either way:
+     static preview: <aside id="sherlock-overlay" data-site data-slug data-api> (server-rendered)
+     Watson:         window.SherlockOverlayConfig = {site_id, page_slug, env, api_base}; this file creates
+                     the aside and, if the host has no mode machinery, sherlockSetMode + its visibility CSS.
+   Token: pasted once by the client, kept in memory + sessionStorage, sent ONLY as the X-Share-Token
+   header (never in a URL).
+   Variant switch: ?v=hero:b,faq:a sets data-variant="b" on [data-sb-section="hero"] (mechanism only). */
+(function () {
+  var cfg = window.SherlockOverlayConfig || null;
+
+  function css(id, text) {
+    if (document.getElementById(id)) return;
+    var st = document.createElement('style'); st.id = id; st.textContent = text; document.head.appendChild(st);
+  }
+  css('sherlock-overlay-css',
+    '#sherlock-overlay{position:fixed;top:0;right:0;bottom:0;width:380px;max-width:100vw;z-index:2147482999;' +
+    'background:#fff;color:#0f172a;box-shadow:-8px 0 30px rgba(0,0,0,.2);overflow:auto;padding:64px 18px 24px;box-sizing:border-box;' +
+    'font:14px/1.5 system-ui,sans-serif;}' +
+    '#sherlock-overlay[hidden]{display:none;}' +
+    '#sherlock-overlay h3{font:800 13px/1.2 system-ui;text-transform:uppercase;letter-spacing:.05em;color:#0369a1;margin:22px 0 8px;}' +
+    '#sherlock-overlay .d-item{border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;margin:0 0 8px;}' +
+    '#sherlock-overlay .d-note{color:#64748b;font-size:12.5px;}' +
+    '#sherlock-overlay textarea{width:100%;min-height:64px;margin:8px 0;font:inherit;padding:8px;border:1px solid #cbd5e1;border-radius:8px;}' +
+    '#sherlock-overlay button.d-go,#sherlock-overlay input{font:inherit;padding:7px 12px;border-radius:8px;border:1px solid #cbd5e1;}' +
+    '#sherlock-overlay button.d-go{background:#0369a1;color:#fff;border-color:#0369a1;cursor:pointer;}' +
+    '@media(max-width:600px){#sherlock-overlay{width:100vw;top:auto;height:75vh;border-radius:16px 16px 0 0;padding-top:20px;}}' +
+    '@media print{#sherlock-mode-toggle,#sherlock-overlay{display:none;}}');
+
+  // Watson host: the static renderer's annotation classes do not exist there, so the same look ships here.
+  if (cfg) css('sherlock-annotation-css',
+    '.annotation,.page-lens{border-left:3px solid #0369a1;background:#f0f9ff;border-radius:0 10px 10px 0;padding:10px 14px;margin:8px auto;max-width:1100px;font:14px/1.5 system-ui,sans-serif;color:#0f172a;}' +
+    '.an-tag{display:inline-block;font-weight:800;font-size:11px;letter-spacing:.04em;color:#0369a1;}.an-tx{margin-top:4px;}.an-ev{margin-top:6px;font-size:13px;color:#64748b;font-style:italic;}' +
+    '.perf{border-left:3px solid #047857;background:#ecfdf5;border-radius:0 10px 10px 0;padding:10px 14px;margin:8px auto;max-width:1100px;font:14px/1.5 system-ui,sans-serif;color:#0f172a;}');
+
+  var root = document.getElementById('sherlock-overlay');
+  if (!root && cfg && cfg.site_id) {
+    root = document.createElement('aside');
+    root.id = 'sherlock-overlay'; root.setAttribute('data-sb', 'chrome'); root.setAttribute('hidden', '');
+    root.setAttribute('aria-label', 'Dossier');
+    root.setAttribute('data-site', String(cfg.site_id));
+    root.setAttribute('data-slug', String(cfg.page_slug || ''));
+    root.setAttribute('data-api', String(cfg.api_base || ''));
+    document.body.appendChild(root);
+  }
+
+  // Watson host: the engine emits the toggle markup; the behaviour (and its visibility rules) comes from here.
+  if (cfg && !window.sherlockSetMode) {
+    var MODES = { site: 1, strategy: 1, performance: 1, bewerk: 1 };
+    css('sherlock-mode-css',
+      'body.site-mode [data-sb="strategy"],body.site-mode [data-sb="performance"],' +
+      'body:not(.perf-mode) [data-sb="performance"],body.perf-mode [data-sb="strategy"]{display:none !important;}' +
+      'body.bewerk-mode [data-sb="strategy"],body.bewerk-mode [data-sb="performance"]{display:none !important;}' +
+      '#sherlock-mode-toggle{position:fixed;bottom:14px;right:14px;z-index:2147483000;display:flex;background:#0f172a;' +
+      'border-radius:999px;padding:3px;box-shadow:0 4px 18px rgba(0,0,0,.3);font:600 13px system-ui,sans-serif;}' +
+      '#sherlock-mode-toggle button{appearance:none;cursor:pointer;border:0;border-radius:999px;background:transparent;color:#e2e8f0;padding:7px 14px;font:inherit;}' +
+      '#sherlock-mode-toggle button.active{background:#fff;color:#0f172a;}' +
+      '#sherlock-dossier-btn{border-left:1px solid rgba(255,255,255,.25) !important;border-radius:0 999px 999px 0 !important;}' +
+      // the fixed toggle must never cover the page's last content (footer links): give the page scroll room below it
+      'body:has(#sherlock-mode-toggle){padding-bottom:64px;}');
+    window.sherlockSetMode = function (mode) {
+      if (!MODES[mode]) mode = 'site';
+      document.body.classList.toggle('site-mode', mode === 'site');
+      document.body.classList.toggle('perf-mode', mode === 'performance');
+      document.body.classList.toggle('bewerk-mode', mode === 'bewerk');
+      var c = document.getElementById('sherlock-mode-toggle');
+      if (c) c.querySelectorAll('button[data-mode]').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-mode') === mode); });
+      try { sessionStorage.setItem('sherlockMode', mode); } catch (e) {}
+      try { document.dispatchEvent(new CustomEvent('sherlock:mode', { detail: mode })); } catch (e) {}
+      try { if (location.hash !== '#dossier') history.replaceState(null, '', '#' + mode); } catch (e) {}
+    };
+    var h0 = (location.hash || '').slice(1), s0 = 'site';
+    try { s0 = sessionStorage.getItem('sherlockMode') || 'site'; } catch (e) {}
+    window.sherlockSetMode(MODES[h0] ? h0 : s0);
+    window.addEventListener('hashchange', function () { var m = (location.hash || '').slice(1); if (MODES[m]) window.sherlockSetMode(m); });
+    // No inline handlers on Watson (CSP-friendly): the engine emits plain buttons, this wires them.
+    document.addEventListener('click', function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest('#sherlock-mode-toggle button') : null;
+      if (!b) return;
+      if (b.id === 'sherlock-dossier-btn') { if (window.sherlockToggleDossier) window.sherlockToggleDossier(); }
+      else if (b.getAttribute('data-mode')) window.sherlockSetMode(b.getAttribute('data-mode'));
+    });
+  }
+
+  // ── Bewerk mode (WI #1567) — inline editing with Sherlock's verdict against "onze versie" ──────────────────
+  // Only when cfg.edit_mode (the engine sets it for a logged-in user with edit_pages; anonymous visitors never get
+  // it, nor the nonce). This file renders and collects; it never scores: the verdict, its reason, the block's role
+  // and the page's intent all come from the backend (POST score_url with baseline_html). Hook for other modes on
+  // the same overlay: window.sherlockBewerk + the 'sherlock:bewerk' DOM event ({detail: {state: 'open'|'close'}}).
+  // The engine sets edit_mode + edit_nonce only for a logged-in user with edit_pages + edit_post on this page
+  // (WP-block-theme-bouw inc/client-view-overlay.php, bouw_overlay_can_edit). Both are required here as well.
+  if (cfg && cfg.edit_mode === true && cfg.edit_nonce && cfg.post_id) initBewerk(cfg);
+
+  function initBewerk(cfg) {
+    css('sherlock-bewerk-css',
+      '.sh-editable-active{outline:2px dashed #0369a1 !important;background:rgba(3,105,161,.05) !important;cursor:text;}' +
+      '#sh-bewerk-panel{position:fixed;bottom:72px;left:50%;transform:translateX(-50%);z-index:2147483001;box-sizing:border-box;' +
+      'background:#fff;color:#0f172a;border:1px solid #cbd5e1;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.18);' +
+      'padding:14px 18px;font:14px/1.5 system-ui,sans-serif;width:min(600px,calc(100vw - 32px));max-height:60vh;overflow:auto;}' +
+      '#sh-bewerk-panel[hidden]{display:none;}' +
+      '#sh-bewerk-panel .sh-head{display:flex;justify-content:space-between;align-items:center;}' +
+      '#sh-bewerk-panel .sh-close{background:none;border:0;font-size:16px;cursor:pointer;padding:0 4px;}' +
+      '#sh-bewerk-panel dl{margin:8px 0;padding:8px 10px;background:#f0f9ff;border-radius:8px;font-size:12.5px;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;}' +
+      '#sh-bewerk-panel dt{color:#0369a1;font-weight:600;}#sh-bewerk-panel dd{margin:0;color:#334155;}' +
+      '#sh-bewerk-panel dd.sh-tbc{color:#94a3b8;font-style:italic;}' +
+      '#sh-bewerk-panel .sh-verdict{font-weight:700;margin:6px 0 2px;}' +
+      '#sh-bewerk-panel .sh-verdict.beter{color:#047857;}#sh-bewerk-panel .sh-verdict.zwakker{color:#b91c1c;}' +
+      '#sh-bewerk-panel .sh-verdict.even_goed{color:#0369a1;}' +
+      '#sh-bewerk-panel .sh-reason,#sh-bewerk-panel .sh-note{color:#475569;font-size:12.5px;margin:2px 0 6px;}' +
+      '#sh-bewerk-panel .sh-lens{font-size:12.5px;color:#334155;margin:2px 0;}' +
+      '#sh-bewerk-panel .sh-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}' +
+      '#sh-bewerk-panel .sh-actions button{font:inherit;padding:7px 14px;border-radius:8px;border:1px solid #cbd5e1;cursor:pointer;background:#f8fafc;}' +
+      '#sh-bewerk-panel .sh-actions button.sh-save{background:#0369a1;color:#fff;border-color:#0369a1;}' +
+      '#sh-bewerk-panel .sh-actions button:disabled{opacity:.5;cursor:not-allowed;}');
+
+    var EDITABLE = 'h1,h2,h3,p,.wp-block-button__link';
+    // One edit session. `session` invalidates every pending answer of an earlier session; `seq` every earlier
+    // keystroke's answer; `busy` freezes the session while a save or a restore is in flight.
+    var st = { target: null, origHtml: '', origText: '', baselineHtml: '', session: 0, seq: 0, timer: null,
+               busy: false, onInput: null, verdict: null };
+
+    function emit(state) {
+      try { document.dispatchEvent(new CustomEvent('sherlock:bewerk', { detail: { state: state, target: st.target } })); } catch (e) {}
+    }
+    function node(tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; }
+    function panel() {
+      var p = document.getElementById('sh-bewerk-panel');
+      if (!p) { p = node('div'); p.id = 'sh-bewerk-panel'; p.setAttribute('hidden', ''); p.setAttribute('aria-live', 'polite'); document.body.appendChild(p); }
+      return p;
+    }
+    function part(cls) { return panel().querySelector('.' + cls); }
+    function note(msg) { var n = part('sh-note'); if (n) n.textContent = msg || ''; }
+    function countOf(hay, needle) { return needle ? hay.split(needle).length - 1 : 0; }
+    function escapeHtml(t) { return String(t).replace(/&/g, '&amp;').replace(/<\/g, '&lt;').replace(/>/g, '&gt;'); }
+
+    // The page as the scorer sees it: the content area without the overlay's own chrome and annotations.
+    function contentRoot() { return document.querySelector('.wp-block-post-content') || document.querySelector('main') || document.body; }
+    function pageHtml() {
+      var c = contentRoot().cloneNode(true);
+      c.querySelectorAll('[data-sb],#sh-bewerk-panel,#sherlock-overlay,#sherlock-mode-toggle,script,style').forEach(function (n) { n.parentNode.removeChild(n); });
+      c.querySelectorAll('[contenteditable]').forEach(function (n) { n.removeAttribute('contenteditable'); });
+      return c.innerHTML;
+    }
+    function blockRef(el) {
+      var sec = el.closest('[data-sb-section]');
+      return { tag: el.tagName.toLowerCase(), section_id: sec ? sec.getAttribute('data-sb-section') : null };
+    }
+
+    // ── panel rendering (projection only) ────────────────────────────────────────────────────────────────────
+    function renderShell() {
+      var p = panel(); p.innerHTML = '';
+      var head = node('div', null, 'sh-head'); head.appendChild(node('strong', 'Bewerk'));
+      var x = node('button', '✕', 'sh-close'); x.type = 'button'; x.setAttribute('aria-label', 'Sluiten'); head.appendChild(x);
+      p.appendChild(head);
+      var ctx = node('dl', null, 'sh-context'); ctx.appendChild(node('dt', 'Plan')); ctx.appendChild(node('dd', 'wordt opgehaald…'));
+      p.appendChild(ctx);
+      p.appendChild(node('div', '', 'sh-verdict'));
+      p.appendChild(node('div', '', 'sh-reason'));
+      p.appendChild(node('div', '', 'sh-lenses'));
+      p.appendChild(node('div', '', 'sh-note'));
+      var acts = node('div', null, 'sh-actions');
+      [['sh-save', 'Opslaan'], ['sh-cancel', 'Annuleren'], ['sh-restore', 'Terugzetten naar vorige versie']].forEach(function (b) {
+        var btn = node('button', b[1], b[0]); btn.type = 'button'; acts.appendChild(btn);
+      });
+      p.appendChild(acts);
+      p.removeAttribute('hidden');
+    }
+    // What this block does in the plan. A field the backend could not state in client language = "te bevestigen".
+    function renderContext(bc) {
+      var dl = part('sh-context'); if (!dl) return;
+      dl.innerHTML = '';
+      function row(label, value, always) {
+        if (!value && !always) return;
+        dl.appendChild(node('dt', label));
+        dl.appendChild(node('dd', value || 'te bevestigen', value ? '' : 'sh-tbc'));
+      }
+      bc = bc || {};
+      row('Doelterm', bc.doelterm, true);
+      row('Intentie van de pagina', bc.intent, true);
+      row('Rol van dit blok', bc.rol, true);
+      row('Waarom in het plan', bc.waarom, false);
+      row('Regel voor dit blok', bc.regel, false);
+      row('Status van het plan', bc.plan_status, false);
+    }
+    function renderContextUnavailable(msg) {
+      var dl = part('sh-context'); if (!dl) return;
+      dl.innerHTML = ''; dl.appendChild(node('dt', 'Plan')); dl.appendChild(node('dd', msg, 'sh-tbc'));
+    }
+    function renderVerdict(cmp) {
+      var v = part('sh-verdict'), r = part('sh-reason'), l = part('sh-lenses');
+      v.className = 'sh-verdict ' + cmp.verdict; v.textContent = cmp.verdict_label || '';
+      r.textContent = cmp.reason || '';
+      l.innerHTML = '';
+      (cmp.lenses || []).forEach(function (x) {   // extra lenses from the scorer, rendered generically
+        if (!x || !x.label) return;
+        l.appendChild(node('div', x.label + ': ' + (x.verdict_label || x.verdict || '') + (x.reason ? ' — ' + x.reason : ''), 'sh-lens'));
+      });
+    }
+    function renderPending(msg) {
+      var v = part('sh-verdict'); if (v) { v.className = 'sh-verdict'; v.textContent = msg; }
+      var r = part('sh-reason'); if (r) r.textContent = '';
+      var l = part('sh-lenses'); if (l) l.innerHTML = '';
+    }
+    function setBusy(on) {
+      st.busy = on;
+      panel().querySelectorAll('.sh-actions button,.sh-close').forEach(function (b) { b.disabled = on; });
+      if (st.target) st.target.setAttribute('contenteditable', on ? 'false' : 'true');   // what is saved is what was judged
+    }
+
+    // ── verdict: the backend scores "onze versie" and the edit with the same function ───────────────────────────
+    // cb(data, null) on an answer; cb(null, cause) otherwise: 'geen_doelterm', 'geen_brief' (no plan for this term),
+    // 'score_http_<status>' or 'score_network' (the observation failed — never read as "no plan").
+    function requestVerdict(html, el, cb) {
+      if (!cfg.keyword) return cb(null, 'geen_doelterm');
+      fetch(cfg.score_url, {
+        method: 'POST', credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json', 'X-WP-Nonce': cfg.edit_nonce },
+        body: JSON.stringify({ keyword: cfg.keyword, html: html, baseline_html: st.baselineHtml, block: blockRef(el) })
+      }).then(function (r) {
+        if (r.status === 404) return { _cause: 'geen_brief' };
+        if (!r.ok) throw new Error('score_http_' + r.status);
+        return r.json();
+      }).then(function (d) {
+        if (d && d._cause) return cb(null, d._cause);
+        if (!d || !d.comparison) return cb(null, 'geen_vergelijking');
+        cb(d, null);
+      }).catch(function (e) { cb(null, e && /^score_http_/.test(e.message) ? e.message : 'score_network'); });
+    }
+    var UNAVAILABLE = {
+      geen_doelterm: 'Voor deze pagina is nog geen doelterm vastgelegd: te bevestigen.',
+      geen_brief: 'Voor deze doelterm is nog geen plan: te bevestigen.'
+    };
+    function unavailableText(cause) { return UNAVAILABLE[cause] || 'Sherlock kon deze tekst nu niet beoordelen.'; }
+
+    function judge(isOpen) {
+      var session = st.session, seq = ++st.seq, el = st.target, text = el.textContent;
+      clearTimeout(st.timer);
+      st.verdict = null;                     // a save before the answer arrives logs "niet beoordeeld", never a stale verdict
+      if (!isOpen) renderPending('Sherlock beoordeelt…');
+      // Debounce (800 ms): one live request per pause in typing, not per keystroke; nothing is ever answered from here.
+      st.timer = setTimeout(function () {
+        requestVerdict(pageHtml(), el, function (d, cause) {
+          if (session !== st.session || seq !== st.seq) return;   // another block or a newer edit superseded this answer
+          if (!d) {
+            if (isOpen) renderContextUnavailable(unavailableText(cause));
+            renderPending(isOpen ? '' : unavailableText(cause));
+            st.verdict = { verdict: cause === 'geen_brief' || cause === 'geen_doelterm' ? 'geen_brief' : 'niet_beoordeeld', reason: cause, text: text };
+            return;
+          }
+          renderContext(d.block_context);
+          if (isOpen) renderPending(''); else renderVerdict(d.comparison);
+          st.verdict = { verdict: d.comparison.verdict, reason: d.comparison.reason || '', text: text };
+        });
+      }, isOpen ? 0 : 800);
+    }
+
+    // ── session ─────────────────────────────────────────────────────────────────────────────────────────────
+    function open(el) {
+      if (st.busy || st.target === el) return;
+      if (st.target) close(false);
+      st.session++;
+      st.target = el; st.origHtml = el.innerHTML; st.origText = el.textContent;
+      st.baselineHtml = pageHtml();           // "onze versie": the page as it stands before this edit
+      el.setAttribute('contenteditable', 'true'); el.classList.add('sh-editable-active'); el.focus();
+      renderShell();
+      judge(true);                            // the plan context, before any change
+      st.onInput = function () { judge(false); };
+      el.addEventListener('input', st.onInput);
+      emit('open');
+    }
+    // Closing, cancelling or switching blocks discards an unsaved change; a successful save passes keep=true.
+    function close(keep) {
+      st.session++; clearTimeout(st.timer);
+      var p = panel(); p.setAttribute('hidden', ''); p.innerHTML = '';
+      var el = st.target;
+      if (el) {
+        if (!keep) el.innerHTML = st.origHtml;
+        if (st.onInput) el.removeEventListener('input', st.onInput);
+        el.removeAttribute('contenteditable'); el.classList.remove('sh-editable-active');
+      }
+      st.target = null; st.origHtml = ''; st.origText = ''; st.baselineHtml = ''; st.onInput = null; st.verdict = null;
+      emit('close');
+    }
+
+    // ── WordPress REST (the user's own session + nonce) ─────────────────────────────────────────────────────────
+    function wp(path, opts) {
+      opts = opts || {};
+      return fetch(cfg.rest_url + 'wp/v2/' + (cfg.post_type || 'pages') + '/' + cfg.post_id + path, {
+        method: opts.method || 'GET', credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json', 'X-WP-Nonce': cfg.edit_nonce },
+        body: opts.body ? JSON.stringify(opts.body) : undefined
+      }).then(function (r) {
+        if (!r.ok) throw new Error('WordPress antwoordde met HTTP ' + r.status);
+        return r.json();
+      });
+    }
+    function revisions() { return wp('/revisions?context=edit&per_page=10&orderby=date&order=desc'); }
+    // The newest revision = what the confirmed save stored (WordPress copies every saved state into a revision).
+    function newestRevisionId() { return revisions().then(function (rs) { return rs && rs[0] ? rs[0].id : 0; }); }
+
+    // The dossier hears about an edit ONLY after WordPress confirmed it: the call carries the revision the save
+    // produced, and the site plugin checks that revision before it forwards anything.
+    function logEdit(entry) {
+      if (!cfg.edit_log_url) return Promise.resolve('Opgeslagen. Deze site meldt wijzigingen nog niet aan Sherlock.');
+      return fetch(cfg.edit_log_url, {
+        method: 'POST', credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json', 'X-WP-Nonce': cfg.edit_nonce },
+        body: JSON.stringify(entry)
+      }).then(function (r) { return r.json().catch(function () { return null; }); })
+        .then(function (d) { return d && d.status === 'logged' ? '' : ((d && d.message) || 'Opgeslagen, maar de melding aan Sherlock is niet aangekomen.'); })
+        .catch(function () { return 'Opgeslagen, maar de melding aan Sherlock is niet aangekomen.'; });
+    }
+    function finish(msg) {
+      var done = function () { close(true); try { location.reload(); } catch (e) {} };
+      if (!msg) return done();
+      note(msg); setTimeout(done, 3000);   // let the editor read why the notification did not arrive
+    }
+
+    function save() {
+      var el = st.target;
+      if (!el || st.busy || !cfg.rest_url || !cfg.edit_nonce || !cfg.post_id) return;
+      var newText = el.textContent.trim(), oldText = st.origText.trim();
+      if (newText === oldText) { note('Geen wijziging om op te slaan.'); return; }
+      if (!newText) { note('Een lege tekst kan hier niet opgeslagen worden. Mag dit blok weg, laat het ons weten.'); return; }
+      var v = st.verdict && st.verdict.text === el.textContent ? st.verdict : { verdict: 'niet_beoordeeld', reason: 'score_pending' };
+      setBusy(true);
+      var stored = false;   // WordPress accepted the new content: from here on a failure is "not confirmed", never "not saved"
+      wp('?context=edit&_fields=id,content').then(function (post) {
+        if (!post || !post.content || typeof post.content.raw !== 'string') throw new Error('de pagina-inhoud is niet leesbaar');
+        // Replace the block's old markup (or, failing that, its old text) ONLY when it occurs exactly once: a
+        // page-wide replace would change every identical sentence, and a text that is absent (a title from the
+        // post-title field) must not be reported as saved. Inline markup (spans, em) is kept: the block's own
+        // innerHTML before and after the edit is the first candidate.
+        var raw = post.content.raw, pick = null;
+        [[st.origHtml, el.innerHTML], [escapeHtml(oldText), escapeHtml(newText)], [oldText, escapeHtml(newText)]].some(function (c) {
+          var n = c[0] ? countOf(raw, c[0]) : 0;
+          if (n > 1) throw new Error('deze tekst komt ' + n + ' keer voor in de pagina; de andere plekken blijven ongewijzigd');
+          if (n === 1) { pick = c; return true; }
+          return false;
+        });
+        if (!pick) throw new Error('deze tekst staat niet in de pagina-inhoud (bijvoorbeeld de paginatitel)');
+        return wp('', { method: 'POST', body: { content: raw.split(pick[0]).join(pick[1]) } });
+      }).then(function () { stored = true; return newestRevisionId(); }).then(function (revisionId) {
+        if (!revisionId) throw new Error('WordPress bevestigde geen nieuwe versie');
+        return logEdit({
+          post_id: cfg.post_id, revision_id: revisionId, action: 'opgeslagen',
+          page_slug: cfg.page_slug || 'home', block_type: el.tagName.toLowerCase(),
+          old_text: oldText.slice(0, 8000), new_text: newText.slice(0, 8000),
+          verdict: v.verdict, verdict_reason: String(v.reason || '').slice(0, 200)
+        });
+      }).then(finish).catch(function (e) {
+        if (stored) return finish('Opgeslagen, maar WordPress bevestigde de versie niet; er is niets gemeld.');
+        setBusy(false);
+        note('Niet opgeslagen: ' + (e && e.message ? e.message : 'onbekende fout') + '. Er is niets gemeld.');
+      });
+    }
+
+    // "Terugzetten" = the page's previous WordPress revision (the newest one whose content differs from now).
+    function restore() {
+      if (st.busy || !cfg.rest_url || !cfg.post_id) return;
+      var btn = part('sh-restore');
+      if (btn && !btn.hasAttribute('data-armed')) {   // in-panel confirmation: a second click restores
+        btn.setAttribute('data-armed', '1'); btn.textContent = 'Klik nogmaals: pagina terugzetten';
+        note('Terugzetten zet de hele pagina terug naar de vorige opgeslagen versie.');
+        return;
+      }
+      setBusy(true);
+      var current = '';
+      wp('?context=edit&_fields=id,content').then(function (post) {
+        current = post && post.content ? post.content.raw : '';
+        return revisions();
+      }).then(function (rs) {
+        var prev = (rs || []).filter(function (r) { return r.content && typeof r.content.raw === 'string' && r.content.raw !== current; })[0];
+        if (!prev) throw new Error('er is geen eerdere versie van deze pagina');
+        return wp('', { method: 'POST', body: { content: prev.content.raw } }).then(function () { return prev; });
+      }).then(function (prev) {
+        return newestRevisionId().then(function (revisionId) {
+          if (!revisionId) throw new Error('WordPress bevestigde geen nieuwe versie');
+          return logEdit({
+            post_id: cfg.post_id, revision_id: revisionId, action: 'teruggezet',
+            page_slug: cfg.page_slug || 'home', block_type: 'pagina',
+            old_text: '', new_text: '', verdict: 'niet_beoordeeld',
+            verdict_reason: 'teruggezet naar de versie van ' + String(prev.date || '').slice(0, 19)
+          });
+        });
+      }).then(finish).catch(function (e) {
+        setBusy(false);
+        note('Niet teruggezet: ' + (e && e.message ? e.message : 'onbekende fout') + '.');
+      });
+    }
+
+    document.addEventListener('click', function (ev) {
+      if (!document.body.classList.contains('bewerk-mode')) return;
+      var t = ev.target;
+      if (!t || !t.closest) return;
+      if (t.closest('#sh-bewerk-panel')) {
+        if (st.busy) return;
+        if (t.closest('.sh-save')) save();
+        else if (t.closest('.sh-restore')) restore();
+        else if (t.closest('.sh-cancel,.sh-close')) close(false);
+        return;
+      }
+      var editable = t.closest(EDITABLE);
+      if (!editable || editable.closest('[data-sb]') || editable.closest('#sherlock-overlay')) return;
+      if (t.closest('a')) ev.preventDefault();   // a button/link is edited here, not followed
+      if (st.busy) return;                        // a save in flight owns the session
+      open(editable);
+    });
+    // Leaving Bewerk mode ends the session like the close button.
+    document.addEventListener('sherlock:mode', function (ev) { if (ev.detail !== 'bewerk' && st.target && !st.busy) close(false); });
+
+    window.sherlockBewerk = { open: open, close: close, isBusy: function () { return st.busy; }, target: function () { return st.target; } };
+  }
+  // ── end Bewerk mode ─────────────────────────────────────────────────────────
+
+  if (!root) return;
+  var site = root.getAttribute('data-site'), slug = root.getAttribute('data-slug') || '';
+  var api = root.getAttribute('data-api') || '', KEY = 'sherlockDossierToken:' + site, token = '';
+  try { token = sessionStorage.getItem(KEY) || ''; } catch (e) {}
+  // One link (WI 1596): ?dossier=<code> unlocks the dossier once. The code goes to sessionStorage and leaves the
+  // address bar at once (history.replaceState), so it is not in a shared screenshot or the next copied URL.
+  var fromLink = false;
+  try {
+    var u0 = new URL(location.href), code0 = (u0.searchParams.get('dossier') || '').trim();
+    if (code0) {
+      token = code0; fromLink = true;
+      try { sessionStorage.setItem(KEY, token); } catch (e) {}
+      u0.searchParams.delete('dossier');
+      history.replaceState(null, '', u0.pathname + u0.search + '#dossier');
+    }
+  } catch (e) {}
+
+  try {
+    (new URLSearchParams(location.search).get('v') || '').split(',').forEach(function (pair) {
+      var kv = pair.split(':'); if (kv.length !== 2 || !kv[0]) return;
+      document.querySelectorAll('[data-sb-section="' + kv[0].replace(/"/g, '') + '"]').forEach(function (el) {
+        el.setAttribute('data-variant', kv[1]);
+      });
+    });
+  } catch (e) {}
+
+  function el(tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; }
+  function clear() { while (root.firstChild) root.removeChild(root.firstChild); }
+  function head(t) { return el('h3', t); }
+  function note(t) { return el('div', t, 'd-note'); }
+  function fail(why) { clear(); root.appendChild(head('Dossier')); root.appendChild(note('Dossier niet bereikbaar vanaf deze host: ' + why)); }
+  function req(path, opts) {
+    opts = opts || {}; opts.headers = Object.assign({ 'X-Share-Token': token }, opts.headers || {});
+    opts.credentials = 'omit'; opts.referrerPolicy = 'no-referrer'; opts.cache = 'no-store';
+    return fetch(api + path, opts);
+  }
+
+  // WI 1596: the feedback recorder is its own module (sherlock-feedback.js); this hook is all the overlay knows of it.
+  window.SherlockOverlay = { site: site, api: api, fromLink: fromLink, token: function () { return token; }, req: function (p, o) { return req(p, o); } };
+  function feedback(root) {
+    if (window.SherlockFeedback) { if (root) window.SherlockFeedback.render(root); return; }
+    if (!api || !token || document.getElementById('sherlock-feedback-js')) return;
+    var s = document.createElement('script'); s.id = 'sherlock-feedback-js'; s.async = true; s.src = api + '/static/sherlock-feedback.js';
+    s.onload = function () { if (window.SherlockFeedback && !rootEl.hasAttribute('hidden')) window.SherlockFeedback.render(rootEl); };
+    document.head.appendChild(s);
+  }
+  var rootEl = root;
+
+  function askToken(msg) {
+    clear(); root.appendChild(head('Dossier'));
+    root.appendChild(note(msg || 'Plak de dossiercode die u van ons kreeg.'));
+    var inp = el('input'); inp.type = 'password'; inp.autocomplete = 'off'; inp.setAttribute('aria-label', 'Dossiercode');
+    var go = el('button', 'Openen', 'd-go');
+    go.onclick = function () {
+      token = inp.value.trim(); if (!token) return;
+      try { sessionStorage.setItem(KEY, token); } catch (e) {}
+      load(); loadPage();
+    };
+    root.appendChild(inp); root.appendChild(go);
+  }
+
+  function section(title, items, empty) {
+    root.appendChild(head(title));
+    if (!items.length) { root.appendChild(note(empty)); return; }
+    items.forEach(function (n) { root.appendChild(n); });
+  }
+
+  function questions(list) {
+    return list.map(function (q) {
+      var box = el('div', null, 'd-item');
+      box.appendChild(el('b', q.question));
+      if (q.why_it_matters) box.appendChild(note(q.why_it_matters));
+      var ta = el('textarea'); ta.setAttribute('aria-label', 'Uw antwoord');
+      var go = el('button', 'Beantwoorden', 'd-go'), msg = note('');
+      go.onclick = function () {
+        if (!ta.value.trim()) return;
+        go.disabled = true;
+        req('/api/client-view-public/' + encodeURIComponent(site) + '/clarifications/' + q.id + '/answer', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ answer: ta.value })
+        }).then(function (r) {
+          if (r.ok) { msg.textContent = 'Bedankt, uw antwoord is binnen.'; setTimeout(load, 800); return; }
+          return r.json().catch(function () { return {}; }).then(function (b) { go.disabled = false; msg.textContent = (typeof b.detail === 'string' && b.detail) || (r.status === 422 ? 'Uw antwoord is te lang of leeg.' : 'Mislukt (' + r.status + ')'); });
+        }).catch(function (e) { go.disabled = false; msg.textContent = 'Niet verzonden: ' + e.message; });
+      };
+      box.appendChild(ta); box.appendChild(go); box.appendChild(msg);
+      return box;
+    });
+  }
+
+  function ideaBox() {
+    var box = el('div', null, 'd-item');
+    var ta = el('textarea'); ta.setAttribute('aria-label', 'Uw feedback of idee');
+    var go = el('button', 'Versturen', 'd-go'), msg = note('');
+    go.onclick = function () {
+      if (!ta.value.trim()) return;
+      go.disabled = true;
+      req('/api/client-view-public/' + encodeURIComponent(site) + '/client-input/idea', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: ta.value })
+      }).then(function (r) {
+        if (r.ok) { ta.value = ''; go.disabled = false; msg.textContent = 'Bedankt, uw opmerking staat in het dossier.'; return; }
+        return r.json().catch(function () { return {}; }).then(function (b) {
+          go.disabled = false;
+          var det = b.detail, txt = typeof det === 'string' ? det : (det && typeof det.message === 'string' ? det.message : '');
+          msg.textContent = txt || (r.status === 429 ? 'Te veel berichten vandaag. Probeer het morgen opnieuw.' : r.status === 401 || r.status === 403 ? 'Deze link is niet (meer) geldig. Vraag ons om een nieuwe.' : r.status === 409 ? 'We kunnen dit nu nog niet in uw dossier plaatsen. Probeer het later opnieuw.' : r.status === 422 ? 'Uw opmerking is te lang of leeg.' : 'Mislukt (' + r.status + ')');
+        });
+      }).catch(function (e) { go.disabled = false; msg.textContent = 'Niet verzonden: ' + e.message; });
+    };
+    box.appendChild(ta); box.appendChild(go); box.appendChild(msg);
+    return box;
+  }
+
+  function goals(sp) {
+    var res = sp.resultaat || {}, out = [];
+    if (res.goal) out.push(el('div', res.goal, 'd-item'));
+    (res.kpis || []).forEach(function (k) {
+      var b = el('div', null, 'd-item');
+      b.appendChild(el('b', k.name));
+      b.appendChild(el('div', k.measured ? String(k.value) + (k.target != null ? ' (doel ' + k.target + ')' : '') : (k.reason_if_not || 'nog niet gemeten')));
+      if (k.source) b.appendChild(note(k.source));
+      out.push(b);
+    });
+    return out;
+  }
+
+  function work(sp) {
+    var rows = [];
+    (sp.nu || []).forEach(function (x) { rows.push({ k: 'bezig', t: x.wat, d: x.status, p: x.page_slug }); });
+    if (sp.volgende && sp.volgende.wat) rows.push({ k: 'volgende', t: sp.volgende.wat, d: sp.volgende.wanneer, p: sp.volgende.page_slug });
+    (sp.gedaan || []).slice(0, 5).forEach(function (x) { rows.push({ k: 'gedaan', t: x.wat, d: x.datum, p: x.page_slug }); });
+    var here = rows.filter(function (r) { return r.p && r.p === slug; });
+    var bound = here.length > 0, shown = bound ? here : rows;
+    var out = shown.map(function (r) {
+      var b = el('div', null, 'd-item'); b.appendChild(el('b', r.t));
+      b.appendChild(note(r.k + (r.d ? ' · ' + r.d : ''))); return b;
+    });
+    if (!bound && rows.length) out.unshift(note('Nog niet aan deze pagina gekoppeld: dit is het hele project.'));
+    return out;
+  }
+
+  function load() {
+    if (!token) { askToken(); return; }
+    clear(); root.appendChild(note('Laden...'));
+    req('/api/client-view-public/' + encodeURIComponent(site)).then(function (r) {
+      if (r.status === 401) { token = ''; try { sessionStorage.removeItem(KEY); } catch (e) {} askToken('Deze dossiercode is niet (meer) geldig.'); return; }
+      if (!r.ok) { fail('server antwoordde ' + r.status); return; }
+      return r.json().then(function (d) {
+        var sp = d.status_projection || {};
+        clear(); root.appendChild(head('Dossier'));
+        section('Wacht op u', questions(d.clarifications || []), 'Geen open vragen.');
+        root.appendChild(head('Feedback of idee')); root.appendChild(ideaBox());
+        section('Doelen en meting', goals(sp), 'Nog geen doelen vastgelegd.');
+        section('Wie werkt hieraan', work(sp), 'Nog niets gepland.');
+        feedback(root);
+      });
+    }).catch(function (e) { fail((e && e.message) || 'netwerk of CORS'); });
+  }
+
+  // STRATEGIE / PRESTATIE on the page itself (Watson host). Renders the per-page projection as sent; a field the
+  // server sent as null renders nothing (no invented text); a section the page does not carry gets nothing.
+  function mark(kind, text, label, ev, cls) {
+    var a = document.createElement('aside'); a.setAttribute('data-sb', kind); a.className = cls || 'annotation';
+    var tag = el('span', label, 'an-tag'); a.appendChild(tag); a.appendChild(el('div', text, 'an-tx'));
+    if (ev) a.appendChild(el('div', ev, 'an-ev')); return a;
+  }
+  function drop(sel) { document.querySelectorAll(sel).forEach(function (n) { n.parentNode.removeChild(n); }); }
+  function pageNotes(d) {
+    drop('[data-sb-note]');
+    var first = document.querySelector('[data-sb-section]'), host = first ? first.parentNode : document.body;
+    function top(n) { n.setAttribute('data-sb-note', 'page'); host.insertBefore(n, first || host.firstChild); }
+    var dec = d.decision || {}, post = d.posture || {}, br = d.brief || {};
+    if (d.state === 'no_decision') top(mark('strategy', 'Voor deze pagina is nog geen besluit genomen.', '◈ STRATEGIE'));
+    else {
+      var line = [dec.outcome_label, dec.state_label].filter(Boolean).join(' · ');
+      var ev = (dec.why || []).map(function (r) { return r.observation ? r.observation + (r.source ? ' (' + r.source + ')' : '') : ''; }).filter(Boolean).slice(0, 3).join(' · ');
+      var meta = [post.label ? 'Strategie: ' + post.label : '', br.approval_label ? 'Paginaplan: ' + br.approval_label : ''].filter(Boolean).join(' · ');
+      if (line) top(mark('strategy', line, '◈ BESLISSING', ev || meta));
+      if (dec.verwacht_effect) top(mark('strategy', dec.verwacht_effect, '◈ VERWACHT EFFECT', meta));
+    }
+    var b = d.baseline || {}, pf;
+    if (b.state === 'measured') {
+      pf = mark('performance', (b.sources || []).map(function (s) {
+        return s.name + ': ' + (s.metrics || []).map(function (m) { return m.value + ' ' + m.label; }).join(', ') + (s.data_until ? ' (t/m ' + s.data_until + ')' : '');
+      }).join(' | '), '◈ PRESTATIE - baseline', '', 'perf');
+    } else pf = mark('performance', 'nog niet gemeten', '◈ PRESTATIE', '', 'perf');
+    pf.setAttribute('data-sb-note', 'page'); host.insertBefore(pf, first || host.firstChild);
+    (d.sections || []).forEach(function (s) {
+      var target = document.querySelector('[data-sb-section="' + String(s.section_id).replace(/"/g, '') + '"]');
+      if (!target) return;
+      [['ROL', s.rol], ['BESLISSING', s.beslissing], ['VERWACHT EFFECT', s.verwacht_effect], ['BEWIJS', s.bewijs]].forEach(function (f) {
+        if (!f[1]) return;
+        var n = mark('strategy', f[1], '◈ ' + f[0]); n.setAttribute('data-sb-note', s.section_id);
+        target.parentNode.insertBefore(n, target);
+      });
+    });
+  }
+  function pageUnavailable() {
+    drop('[data-sb-note]');
+    var first = document.querySelector('[data-sb-section]'), host = first ? first.parentNode : document.body;
+    var n = mark('strategy', 'Voor deze pagina is nog geen strategienotitie beschikbaar.', '◈ STRATEGIE');
+    n.setAttribute('data-sb-note', 'page'); host.insertBefore(n, first || host.firstChild);
+  }
+  function loadPage() {
+    if (!cfg || !token) return;
+    req('/api/client-view-public/' + encodeURIComponent(site) + '/pages/' + encodeURIComponent(slug || 'home') +
+        (cfg.page_path ? '?path=' + encodeURIComponent(cfg.page_path) : ''))
+      .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d) pageNotes(d); else pageUnavailable(); }).catch(pageUnavailable);
+  }
+  loadPage();
+  feedback(null);
+
+  window.sherlockToggleDossier = function (force) {
+    var open = typeof force === 'boolean' ? force : root.hasAttribute('hidden');
+    if (open) { root.removeAttribute('hidden'); try { history.replaceState(null, '', '#dossier'); } catch (e) {} load(); }
+    else { root.setAttribute('hidden', ''); try { history.replaceState(null, '', '#' + (sessionStorage.getItem('sherlockMode') || 'strategy')); } catch (e) {} }
+  };
+  if (location.hash === '#dossier') window.sherlockToggleDossier(true);
+  window.addEventListener('hashchange', function () { if (location.hash === '#dossier') window.sherlockToggleDossier(true); });
+})();
+</script>
+</body>
+</html>
