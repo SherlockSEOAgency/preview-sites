@@ -26,3 +26,4 @@ Static HTML previews for Sherlock client presentations.
 - `sherlockseo-bewijs/` -> sherlockseo-bewijs.preview.sherlockseo.com (concept volledige site 'Eerst het bewijs', 23/11/2026; build in mcp-audit-platform .sherlock-site/build.py; formulieren inert, noindex)
 - `sherlockseo-need-preview/` -> sherlockseo-need.preview.sherlockseo.com (sherlockseo.com uit de beslissingen per zoekvraag, staging-run 22/12/2026; Engelse homepage gecomponeerd per behoefte; gegenereerd door de statische preview-keten, noindex)
 - `a4w-voorstel-7k4d/` -> a4w-voorstel-7k4d.preview.sherlockseo.com (ontwerp homepage en modelpagina A4W, 23/12/2026; formulieren inert, noindex)
+- `boxinoffice-onepager/` -> boxinoffice-onepager.preview.sherlockseo.com (Box in Office, kantoormerk van Style at Home: ontwerp onepager 24/12/2026 voor feedback; foto's en huisstijl van styleathome.be; alleen mailto/tel naar de klant zelf, geen formulier, noindex)
