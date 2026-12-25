@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Kartonnen meubelen voor kantoren | Box in Office</title>
-<meta name="description" content="Box in Office richt kantoren in met kartonnen meubelen. Een merk van Style at Home in Aartselaar.">
+<title>Kantoor inrichten met kartonnen meubelen | Box in Office</title>
+<meta name="description" content="Box in Office richt lege kantoorverdiepingen in met kartonnen meubelen. Het kantoormerk van Style at Home in Aartselaar.">
 <style>
 @font-face{font-family:Oswald;src:url(assets/oswald-500.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:"Open Sans";src:url(assets/open-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -13,12 +13,16 @@
 :root{--geel:#ffff00;--amber:#ffb600;--inkt:#171717;--grijs:#f4f4f2}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{font:400 17px/1.65 "Open Sans",system-ui,sans-serif;color:var(--inkt);background:#fff;overflow-wrap:break-word}
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,.merk{font-family:Oswald,system-ui,sans-serif;font-weight:700;line-height:1.12}
-h1{font-size:clamp(2.3rem,5vw,3.7rem);text-wrap:balance}
-h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:28px}
+h1{font-size:clamp(2.3rem,4.6vw,3.5rem);text-wrap:balance}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:18px;text-wrap:balance}
 h3{font-size:1.35rem;margin-bottom:8px}
+a:focus-visible{outline:3px solid var(--inkt);outline-offset:3px}
+.contact a:focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;color:var(--inkt);padding:8px 14px;z-index:9}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
 header{border-bottom:1px solid #e6e6e2}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
@@ -26,95 +30,142 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .id img{width:64px;height:64px}
 .merk{font-size:1.55rem;text-transform:uppercase}
 .van{display:block;font:400 .82rem/1.4 "Open Sans",sans-serif;text-transform:none}
-.tel{color:inherit;font-weight:600;text-decoration:none;white-space:nowrap}
+nav{display:flex;align-items:center;gap:28px}
+nav a{color:inherit;font-weight:600;text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+nav a.mail{background:var(--inkt);color:#fff;padding:9px 18px;border-radius:4px}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--geel)}
 .hero .foto{order:2;position:relative;min-height:min(620px,74vh)}
-.hero .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero .tekst{align-self:center;padding:56px clamp(20px,4vw,64px) 56px max(20px,(100vw - 1160px)/2)}
+.hero .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero .tekst{align-self:center;padding:56px clamp(20px,4vw,56px) 56px max(20px,(100vw - 1160px)/2)}
 .hero p{margin:20px 0 30px;font-size:1.1rem}
+.acties{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.acties a:not(.knop){color:inherit;font-weight:600}
 .knop{display:inline-block;background:var(--inkt);color:#fff;font-weight:600;text-decoration:none;padding:15px 28px;border-radius:4px}
-.knop:hover,.knop:focus-visible{background:#000;outline:3px solid var(--amber)}
+.knop:hover{background:#000}
 section{padding:76px 0}
-.drie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.drie article{border-top:5px solid var(--amber);padding-top:18px}
-.aanbod{background:var(--grijs)}
-.aanbod .intro{max-width:700px;margin:-12px 0 32px}
+.intro{max-width:720px;margin-bottom:32px}
+.grijs{background:var(--grijs)}
+.paar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.paar figure{position:relative}
+.paar img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.paar figcaption{position:absolute;left:0;top:0;background:var(--geel);font:700 1.05rem Oswald,sans-serif;text-transform:uppercase;padding:4px 14px}
 .galerij{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-figure{background:#fff}
-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
-figcaption{font-weight:600;padding:12px 16px}
-ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;counter-reset:s}
+.galerij figure{background:#fff}
+.galerij img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.galerij figcaption{font-weight:600;padding:12px 16px}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.cases article>p{margin-top:8px}
+.cases h3{margin-top:18px}
+.cases .een img{width:100%;aspect-ratio:3/1;object-fit:cover}
+.cases .paar img{aspect-ratio:3/2}
+.cases .een{display:block}
+.drie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.drie div{border-top:5px solid var(--amber);padding-top:16px}.drie h3{margin:0}
+ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:s;margin-bottom:36px}
 ol li{counter-increment:s}
 ol li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--geel);font:700 1.3rem Oswald,sans-serif;margin-bottom:16px}
+.check{display:inline-block;border:2px dashed #8a5a00;background:#fff6dc;color:#4a3000;font-size:.82rem;font-weight:600;line-height:1.4;padding:3px 9px;border-radius:4px}
+.voorwaarden p{max-width:760px;margin-bottom:12px}
 .contact{background:var(--inkt);color:#fff}
 .contact .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}
 .contact p{margin-bottom:24px}
 .contact .knop{background:var(--geel);color:var(--inkt)}
-.contact .knop:hover,.contact .knop:focus-visible{background:var(--amber);outline-color:#fff}
+.contact .knop:hover{background:var(--amber)}
 .contact a:not(.knop){color:var(--geel)}
 .contact address{font-style:normal;line-height:2}
 footer{font-size:.85rem;padding:26px 0;color:#444}
 footer a{color:inherit}
+@media (max-width:960px){nav a:not(.mail){display:none}}
 @media (max-width:860px){
- .hero,.drie,ol,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero,.drie,.cases,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ ol{grid-template-columns:repeat(2,minmax(0,1fr))}
  .hero .foto{order:0;min-height:0;aspect-ratio:4/3}
- .hero .tekst{padding:32px 20px 40px}
+ .hero .tekst{padding:30px 20px 40px}
  section{padding:52px 0}
  .galerij{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 }
-@media (max-width:560px){.galerij{grid-template-columns:minmax(0,1fr)} .tel{display:none}}
+@media (max-width:560px){.galerij,ol,#voorbeeld .paar{grid-template-columns:minmax(0,1fr)} .merk{font-size:1.25rem} .id img{width:52px;height:52px} .id{gap:10px}}
 </style>
 </head>
 <body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
 <header><div class="wrap">
-  <div class="id"><img src="assets/logo.svg" width="64" height="64" alt="Logo Style at Home"><div class="merk">Box in Office<span class="van">van Style at Home</span></div></div>
-  <a class="tel" href="tel:+32477397695">+32 477 39 76 95</a>
+  <div class="id"><img src="assets/logo.svg" width="64" height="64" alt="Style at Home"><div class="merk">Box in Office<span class="van">van Style at Home</span></div></div>
+  <nav aria-label="Op deze pagina"><a href="#aanbod">Wat we neerzetten</a><a href="#realisaties">Realisaties</a><a href="#werkwijze">Zo werkt het</a><a class="mail" href="#contact">Contact</a></nav>
 </div></header>
-<main>
+<main id="inhoud">
 <div class="hero">
-  <div class="foto"><img src="assets/hero-800.webp" srcset="assets/hero-800.webp 800w, assets/hero-1600.webp 1600w" sizes="(max-width:860px) 100vw, 60vw" width="1600" height="1200" alt="Open kantoor in Zaventem ingericht met kartonnen werktafels, krukken en kasten" fetchpriority="high"></div>
+  <div class="foto"><img src="assets/hero-800.webp" srcset="assets/hero-800.webp 800w, assets/hero-1600.webp 1600w" sizes="(max-width:860px) 100vw, 60vw" width="1600" height="1200" alt="Open kantoorverdieping in Zaventem ingericht met kartonnen werktafels, krukken en kasten" fetchpriority="high"></div>
   <div class="tekst">
-    <h1>Kartonnen meubelen voor je kantoor</h1>
-    <p>Werkplekken, vergadertafels, zithoeken en kasten uit karton. Box in Office, het kantoormerk van Style at Home, richt je ruimte ermee in.</p>
-    <a class="knop" href="#contact">Vraag een voorstel</a>
+    <h1>Je lege kantoor, ingericht met karton</h1>
+    <p>Box in Office zet kartonnen kantoormeubelen op je platform. Kandidaat-huurders zien meteen hoe groot de ruimte is en hoe ze er kunnen werken.</p>
+    <div class="acties"><a class="knop" href="#contact">Vraag een voorstel</a><a href="#voorbeeld">Bekijk voor en na</a></div>
   </div>
 </div>
 
-<section><div class="wrap">
-  <h2>Waarom karton op kantoor</h2>
-  <div class="drie">
-    <article><h3>Lege ruimte wordt kantoor</h3><p>Staat je kantoorverdieping leeg? Met meubelen erin zien bezoekers hoe groot de ruimte is en waar werken, overleggen en ontvangen kan.</p></article>
-    <article><h3>Licht en gemakkelijk op te stellen</h3><p>Kartonnen meubelen wegen weinig en je zet ze zonder veel moeite op.</p></article>
-    <article><h3>Herbruikbaar en recycleerbaar</h3><p>Je kunt ze 10 tot 15 keer opnieuw gebruiken. Daarna zijn ze 100% recycleerbaar.</p></article>
-  </div>
+<section id="voorbeeld"><div class="wrap">
+  <h2>Van leeg platform naar kantoor</h2>
+  <p class="intro">Brussel, gebouw Crystal: twee verdiepingen van 450 m² raakten niet verhuurd. We richtten een half platform van 250 m² in, met ontvangst, receptie, een grote vergadertafel en werkplekken. Binnen de 3 maanden was de volledige 900 m² verhuurd.</p>
+  <div class="paar"><figure><img src="assets/voor-800.webp" srcset="assets/voor-800.webp 800w, assets/voor-1600.webp 1600w" sizes="(max-width:560px) 92vw, 574px" width="1600" height="1067" alt="Lege kantoorverdieping met grijze vloer en ramen langs de linkerkant" loading="lazy"><figcaption>Voor</figcaption></figure><figure><img src="assets/na-800.webp" srcset="assets/na-800.webp 800w, assets/na-1600.webp 1600w" sizes="(max-width:560px) 92vw, 574px" width="1600" height="1067" alt="Dezelfde verdieping met zithoek, groene poefs, werktafels, kasten en planten" loading="lazy"><figcaption>Na</figcaption></figure></div>
 </div></section>
 
-<section class="aanbod"><div class="wrap">
-  <h2>Zo ziet het eruit</h2>
-  <p class="intro">Foto’s van een inrichting van Box in Office in Zaventem, met kartonnen meubelen naast gewone stoelen, planten en decoratie.</p>
+<section class="grijs" id="aanbod"><div class="wrap">
+  <h2>Wat we neerzetten</h2>
+  <p class="intro">Deze foto’s komen uit onze inrichting aan de Lozenberg in Zaventem. Echte stoelen, planten en decoratie maken het karton af.</p>
   <div class="galerij">
-<figure><img src="assets/bureau-800.webp" srcset="assets/bureau-800.webp 800w, assets/bureau-1600.webp 1600w" sizes="(max-width:700px) 92vw, 360px" width="1600" height="1200" alt="Kartonnen werktafels met scheidingswand, krukken en witte kuipstoelen in een open kantoor" loading="lazy"><figcaption>Werkplekken</figcaption></figure>
-<figure><img src="assets/vergadertafel-800.webp" srcset="assets/vergadertafel-800.webp 800w, assets/vergadertafel-1600.webp 1600w" sizes="(max-width:700px) 92vw, 360px" width="1600" height="1200" alt="Grote witte kartonnen vergadertafel met kartonnen krukken bij het raam" loading="lazy"><figcaption>Vergadertafel met krukken</figcaption></figure>
-<figure><img src="assets/lounge-800.webp" srcset="assets/lounge-800.webp 800w, assets/lounge-1600.webp 1600w" sizes="(max-width:700px) 92vw, 360px" width="1600" height="1200" alt="Kartonnen zetels met blauwe hoezen rond kleine salontafels" loading="lazy"><figcaption>Ontvangsthoek</figcaption></figure>
-<figure><img src="assets/zitjes-800.webp" srcset="assets/zitjes-800.webp 800w, assets/zitjes-1600.webp 1600w" sizes="(max-width:700px) 92vw, 360px" width="1600" height="1200" alt="Losse kartonnen zeteltjes en blokken als bijzettafels in een kantoorruimte" loading="lazy"><figcaption>Zitjes voor overleg</figcaption></figure>
-<figure><img src="assets/kasten-800.webp" srcset="assets/kasten-800.webp 800w, assets/kasten-1600.webp 1600w" sizes="(max-width:700px) 92vw, 360px" width="1600" height="1200" alt="Witte kartonnen kasten met donker blad als toog en bergwand" loading="lazy"><figcaption>Toog en kasten</figcaption></figure>
-<figure><img src="assets/scheiding-800.webp" srcset="assets/scheiding-800.webp 800w, assets/scheiding-1600.webp 1600w" sizes="(max-width:700px) 92vw, 360px" width="1600" height="1200" alt="Rijen kartonnen kastblokken die zithoeken in een open verdieping van elkaar scheiden" loading="lazy"><figcaption>Kasten als afscheiding</figcaption></figure>
+<figure><img src="assets/bureau-800.webp" srcset="assets/bureau-800.webp 800w, assets/bureau-1600.webp 1600w" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, 360px" width="1600" height="1200" alt="Kartonnen werktafels met scheidingswand, krukken en kuipstoelen in een open kantoor" loading="lazy"><figcaption>Werkplekken</figcaption></figure>
+<figure><img src="assets/vergadertafel-800.webp" srcset="assets/vergadertafel-800.webp 800w, assets/vergadertafel-1600.webp 1600w" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, 360px" width="1600" height="1200" alt="Grote witte kartonnen vergadertafel met kartonnen krukken bij het raam" loading="lazy"><figcaption>Vergadertafel met krukken</figcaption></figure>
+<figure><img src="assets/lounge-800.webp" srcset="assets/lounge-800.webp 800w, assets/lounge-1600.webp 1600w" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, 360px" width="1600" height="1200" alt="Kartonnen zetels met blauwe hoezen rond kleine salontafels" loading="lazy"><figcaption>Ontvangsthoek</figcaption></figure>
+<figure><img src="assets/zitjes-800.webp" srcset="assets/zitjes-800.webp 800w, assets/zitjes-1600.webp 1600w" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, 360px" width="1600" height="1200" alt="Losse kartonnen zeteltjes met blokken als bijzettafels" loading="lazy"><figcaption>Zitjes voor overleg</figcaption></figure>
+<figure><img src="assets/kasten-800.webp" srcset="assets/kasten-800.webp 800w, assets/kasten-1600.webp 1600w" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, 360px" width="1600" height="1200" alt="Witte kartonnen kasten met een donker blad als toog en bergwand" loading="lazy"><figcaption>Toog en kasten</figcaption></figure>
+<figure><img src="assets/scheiding-800.webp" srcset="assets/scheiding-800.webp 800w, assets/scheiding-1600.webp 1600w" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, 360px" width="1600" height="1200" alt="Rij kartonnen kastblokken die zithoeken op een open verdieping van elkaar scheidt" loading="lazy"><figcaption>Kasten als afscheiding</figcaption></figure>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>In drie stappen</h2>
+<section id="realisaties"><div class="wrap">
+  <h2>Nog twee gebouwen</h2>
+  <div class="cases">
+    <article>
+      <div class="paar"><figure><img src="assets/toyota-voor-1600.webp" width="800" height="532" alt="Leeg gebogen kantoorplatform met een lange raampartij" loading="lazy"><figcaption>Voor</figcaption></figure><figure><img src="assets/toyota-na-1600.webp" width="800" height="533" alt="Hetzelfde platform met kartonnen werktafels met paarse scheidingswanden en krukken" loading="lazy"><figcaption>Na</figcaption></figure></div>
+      <h3>Zaventem, Toyota Building</h3>
+      <p>De 2e verdieping raakte niet verhuurd. We richtten ze in met zithoekjes naast de bureaus en in de vergaderzalen. Binnen de 4 maanden was het platform verhuurd.</p>
+    </article>
+    <article>
+      <div class="een"><img style="aspect-ratio:3/1" src="assets/wetenschap-800.webp" srcset="assets/wetenschap-800.webp 800w, assets/wetenschap-1600.webp 1600w" sizes="(max-width:860px) 92vw, 564px" width="1600" height="1064" alt="Kantoorverdieping in de Wetenschapsstraat in Brussel met kartonnen zithoek, tapijt en bloemen bij de ramen" loading="lazy"></div>
+      <h3>Brussel, Wetenschapsstraat</h3>
+      <p>Van een platform van 1000 m² richtten we 400 m² in, met echte en kartonnen meubelen samen. Binnen de 4 maanden waren 2 verdiepingen, samen 2000 m², verhuurd.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="grijs"><div class="wrap">
+  <h2>Waarom karton</h2>
+  <div class="drie">
+    <div><h3>Gemakkelijk op te stellen</h3></div>
+    <div><h3>10 tot 15 keer herbruikbaar</h3></div>
+    <div><h3>100% recycleerbaar</h3></div>
+  </div>
+</div></section>
+
+<section id="werkwijze"><div class="wrap">
+  <h2>Zo werkt het</h2>
   <ol>
-    <li><h3>Je vraag</h3><p>Vertel ons om welke ruimte het gaat en wat je nodig hebt. Een plan of enkele foto’s helpen.</p></li>
-    <li><h3>Ons voorstel</h3><p>Je krijgt een voorstel met de meubelen die bij je ruimte passen.</p></li>
-    <li><h3>Levering en plaatsing</h3><p>We spreken samen af of wij leveren en plaatsen, of dat je zelf afhaalt in Aartselaar.</p></li>
+    <li><h3>Je vraag</h3><p>Stuur ons het adres, de oppervlakte en een plan of enkele foto’s.</p></li>
+    <li><h3>Ons voorstel</h3><p>We stellen voor welke meubelen en welke aankleding bij je ruimte passen.</p></li>
+    <li><h3>Inrichten</h3><p>Wij brengen alles, monteren de meubelen en kleden de ruimtes aan.</p></li>
+    <li><h3>Ophalen</h3><p>Is de verdieping verhuurd, dan halen we alles weer op.</p></li>
   </ol>
+  <div class="voorwaarden">
+    <p>Huren kan vanaf 3 maanden. Transport, inrichting en montage, een fotoreportage van de ingerichte ruimtes en de inboedelverzekering zitten in de huurprijs.</p>
+    <span class="check">Te bevestigen door Manou</span>
+  </div>
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
   <div>
-    <h2>Vertel ons over je kantoor</h2>
-    <p>Stuur ons een mail met je vraag. Bellen kan ook.</p>
+    <h2>Welke verdieping staat leeg?</h2>
+    <p>Mail ons het adres en de oppervlakte. Bellen kan ook.</p>
     <a class="knop" href="mailto:info@styleathome.be?subject=Aanvraag%20Box%20in%20Office">Mail je vraag</a>
   </div>
   <address>
