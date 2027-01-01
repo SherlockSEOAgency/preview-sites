@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="nl-BE"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><title>Sherlock: de teller loopt, ook als er niemand belt</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:ital,wght@0,700;0,800;1,800&display=swap">
+<style>
+:root{color-scheme:light;--p:#662483;--d:#2d0f3c;--g:#6BB869;--l:#f3ecf7;--i:#251a2b}
+*{box-sizing:border-box;min-width:0;font-variant-numeric:lining-nums}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--i);font:18px/1.55 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,strong,.vraag{font-family:Raleway,system-ui,sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.015em;text-wrap:balance}h1,h2,p{margin:0}
+h1{font-size:clamp(38px,5.6vw,74px)}h2{font-size:clamp(31px,4.3vw,54px)}h1 em,h2 em,strong em{color:var(--p)}
+.w{max-width:1200px;margin:auto;padding:0 24px}.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+section{padding:96px 0}.lead{font-size:21px;max-width:34ch;margin-top:22px}
+.b{display:inline-block;background:var(--g);color:#12210f;font:700 18px "Open Sans",sans-serif;border:0;border-radius:99px;padding:15px 30px;cursor:pointer;text-decoration:none}
+.link{color:inherit;font-weight:700;text-underline-offset:5px}.knoppen{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:32px}
+[tabindex="-1"]{outline:none!important}:focus-visible{outline:3px solid var(--p);outline-offset:4px}.donker :focus-visible,.paars :focus-visible{outline-color:#fff}
+.kop{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;font:800 27px Raleway,sans-serif;color:var(--p)}.kop small{font:400 14px "Open Sans",sans-serif;color:#5d5363}
+.licht{background:var(--l)}.donker{background:var(--d);color:#fff}.paars{background:var(--p);color:#fff}.groen{background:var(--g);color:#12210f}
+.hero{padding:48px 0 64px;overflow:hidden}.hero .two{grid-template-columns:1.15fr .85fr;gap:30px}.stempel{width:100%;max-width:500px;display:block;margin:auto}
+.hef{animation:stempel .9s cubic-bezier(.3,0,.2,1) both}.druk{animation:inkt .1s .42s both}@keyframes stempel{0%{transform:translateY(-40px)}48%{transform:translateY(72px)}100%{transform:none}}@keyframes inkt{from{opacity:0}}
+.film{background:var(--l);border-radius:16px;overflow:hidden;color:var(--i)}.film svg{display:block;width:100%}.film button{width:100%;min-height:54px;border:0;background:var(--g);color:#12210f;font:700 17px "Open Sans",sans-serif;cursor:pointer}
+#zeg{min-height:84px;padding:14px 20px;font-weight:600;font-size:19px;display:flex;align-items:center;justify-content:center;text-align:center;background:#fff}
+.kaart{background:#fff;border-radius:18px;padding:36px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;color:var(--i)}
+.teller{display:flex;gap:7px}.teller i{height:7px;flex:1;border-radius:9px;background:#ddd2e3}.teller i.ja{background:#34822f}.teller i.nee{background:var(--p)}
+.vraag{font-size:clamp(26px,3vw,36px)}.kies{display:flex;flex-wrap:wrap;gap:10px}.kies button{border:2px solid var(--p);background:#fff;color:var(--p);font:700 17px "Open Sans",sans-serif;border-radius:99px;padding:11px 22px;cursor:pointer}.kies button:hover{background:var(--p);color:#fff}
+.tek{width:100%;display:block}.tek.onder{margin-top:28px;max-width:440px}.tekad{position:absolute;left:3%;bottom:7%;width:94%}.meter{width:125%;margin:-40px -12%;display:block;mix-blend-mode:multiply;filter:brightness(1.09)}.meterad{background:#f3f3f5}.foto{width:100%;display:block;border-radius:16px}.vulfoto{position:absolute;left:0;right:0;bottom:0;width:100%;height:60%;object-fit:cover}.uitslag svg{width:min(100%,370px);display:block;margin:0 0 14px -8px}
+.enveloppen svg{width:100%;display:block}s{opacity:.65;text-decoration-thickness:4px;text-decoration-color:var(--g)}.paars em{color:#a5e3a3}.donker em{color:#a5e3a3}
+.staaf{display:flex;align-items:flex-end;gap:16px;height:320px}.staaf span{flex:1;background:#cdbfd5;border-radius:8px 8px 0 0;padding:16px;display:flex;flex-direction:column;font-size:16px;color:var(--i)}.staaf .g{background:var(--g)}.staaf b{font:700 clamp(20px,2.5vw,32px)/1.1 "Open Sans",sans-serif}
+.zegt{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:80px}.zegt blockquote{margin:0;border-top:4px solid var(--g);padding-top:20px;font:800 24px/1.25 Raleway,sans-serif}.zegt cite{display:block;font:400 16px/1.4 "Open Sans",sans-serif;margin-top:14px;color:#5d5363}
+form{background:#fff;color:var(--i);border-radius:18px;padding:32px;display:grid;gap:16px}label{font-weight:700;font-size:16px}input,textarea{display:block;width:100%;margin-top:6px;border:1px solid #9a8aa3;border-radius:8px;padding:12px;font:17px "Open Sans",sans-serif;color:inherit;background:#fff}form .b{justify-self:start}
+.ads{background:#e9e4ec}.ads h2{color:var(--p)}.m{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}.m article{background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.t{padding:18px;font-size:16px;min-height:142px}.t b{display:block}.k{padding:16px 18px;font-weight:700}
+.beeld{aspect-ratio:1;position:relative;overflow:hidden;padding:26px;display:flex;flex-direction:column}.beeld strong{font-size:31px;position:relative;z-index:1}.beeld .groot{font-size:62px;margin:auto 0 8px}.beeld .groot+strong{margin-bottom:auto}.beeld .cit{margin:auto 0;font-size:30px;line-height:1.2}
+.ministempel{position:absolute;width:66%;right:0;bottom:0}.beeld .envelopes{position:absolute;left:0;right:0;bottom:0;width:100%}.vul{position:absolute;left:0;bottom:0;width:100%}.beeld .staaf{height:100%}.beeld .staaf b{font-size:22px}
+.gad{background:#fff;border-radius:12px;padding:22px;margin-top:30px;max-width:680px}.gad b{display:block;font-weight:400;color:#1a0dab;font-size:21px;line-height:1.3;margin:4px 0 6px}.gad small{color:#4d5156}
+.gad+p{margin-top:14px;font-size:16px;color:#5d5363;max-width:80ch}
+@media(max-width:860px){.two,.hero .two,.m,.zegt{grid-template-columns:1fr;gap:34px}section{padding:64px 0}.hero{padding:20px 0 44px}.stempel{max-width:330px}.kaart{padding:26px;min-height:310px}.zegt{margin-top:52px}.staaf{height:250px}.t{min-height:0}.kop small{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head><body><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden">
+<defs>
+  <symbol id="arrow-down" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M6 19h13V6"/>
+  </symbol>
+  <symbol id="arrow-right" viewBox="0 0 24 24">
+    <path d="M3 12h17M13 5l7 7-7 7"/>
+  </symbol>
+  <symbol id="arrow-out" viewBox="0 0 24 24">
+    <path d="M5 19 19 5M6 5h13v13"/>
+  </symbol>
+  <symbol id="arrow-up" viewBox="0 0 24 24">
+    <path d="M12 21V3M5 10l7-7 7 7"/>
+  </symbol>
+  <linearGradient id="handle-black" x1="0" x2="1" y1=".22" y2=".31">
+    <stop stop-color="#161714"/>
+    <stop offset=".065" stop-color="#353632"/>
+    <stop offset=".16" stop-color="#171916"/>
+    <stop offset=".30" stop-color="#0e100e"/>
+    <stop offset=".53" stop-color="#191a17"/>
+    <stop offset=".72" stop-color="#282925"/>
+    <stop offset=".88" stop-color="#0c0d0b"/>
+    <stop offset="1" stop-color="#242520"/>
+  </linearGradient>
+  <radialGradient id="knob-shine" cx=".28" cy=".14" r=".83">
+    <stop stop-color="#6e7068"/>
+    <stop offset=".22" stop-color="#3b3e38"/>
+    <stop offset=".57" stop-color="#20221e"/>
+    <stop offset=".88" stop-color="#10110f"/>
+    <stop offset="1" stop-color="#1b1d19"/>
+  </radialGradient>
+  <linearGradient id="window-shine" x1="0" x2=".8" y1="0" y2="1">
+    <stop stop-color="#f8f8e9" stop-opacity=".85"/>
+    <stop offset=".45" stop-color="#eaeae0" stop-opacity=".21"/>
+    <stop offset="1" stop-color="#b9bbaf" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rim-shine">
+    <stop stop-color="#0a0b09"/>
+    <stop offset=".08" stop-color="#43453e"/>
+    <stop offset=".17" stop-color="#686960"/>
+    <stop offset=".29" stop-color="#22231f"/>
+    <stop offset=".5" stop-color="#10110e"/>
+    <stop offset=".71" stop-color="#3a3b36"/>
+    <stop offset=".85" stop-color="#171815"/>
+    <stop offset=".96" stop-color="#30312b"/>
+    <stop offset="1" stop-color="#0e0e0c"/>
+  </linearGradient>
+  <linearGradient id="base-top" x1=".2" y1="0" x2=".8" y2="1">
+    <stop stop-color="#383a34"/>
+    <stop offset=".36" stop-color="#262721"/>
+    <stop offset=".75" stop-color="#151613"/>
+    <stop offset="1" stop-color="#292a24"/>
+  </linearGradient>
+  <linearGradient id="base-front" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#383a33"/>
+    <stop offset=".05" stop-color="#53544b"/>
+    <stop offset=".11" stop-color="#272822"/>
+    <stop offset=".28" stop-color="#1f201b"/>
+    <stop offset=".79" stop-color="#11120f"/>
+    <stop offset=".92" stop-color="#1d1e19"/>
+    <stop offset="1" stop-color="#080907"/>
+  </linearGradient>
+  <linearGradient id="base-gloss">
+    <stop stop-color="#6c6d62" stop-opacity=".52"/>
+    <stop offset=".07" stop-color="#fff" stop-opacity=".04"/>
+    <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".89" stop-color="#000" stop-opacity=".18"/>
+    <stop offset=".985" stop-color="#a8a99d" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".42"/>
+  </linearGradient>
+  <linearGradient id="rubber-red" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#250c31"/>
+    <stop offset=".32" stop-color="#50196a"/>
+    <stop offset=".83" stop-color="#662483"/>
+    <stop offset="1" stop-color="#2d0f3c"/>
+  </linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2=".85" y2="1">
+    <stop stop-color="#5a1e76"/>
+    <stop offset=".45" stop-color="#7b2f9c"/>
+    <stop offset="1" stop-color="#5a1e76"/>
+  </linearGradient>
+  <linearGradient id="envelope-paper" x2=".3" y2="1">
+    <stop stop-color="#fffdf3"/>
+    <stop offset="1" stop-color="#e7dfce"/>
+  </linearGradient>
+  <filter id="blur-shadow" x="-60%" y="-100%" width="220%" height="300%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="17"/>
+  </filter>
+  <filter id="fine-shadow" x="-30%" y="-60%" width="160%" height="220%">
+    <feGaussianBlur stdDeviation="4.3"/>
+  </filter>
+  <filter id="soft-handle" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="2.6"/>
+  </filter>
+  <filter id="stamp-roughness" x="-6%" y="-12%" width="112%" height="124%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".36" numOctaves="3" seed="12" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".53" numOctaves="3" seed="7" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  4.5 0 0 0 -1.32" result="dust"/>
+    <feComposite in="rough" in2="dust" operator="in"/>
+  </filter>
+  <filter id="little-shadow" x="-30%" y="-30%" width="170%" height="180%">
+    <feDropShadow dx="3" dy="7" stdDeviation="6" flood-color="#20190f" flood-opacity=".28"/>
+  </filter>
+  <pattern id="rubber-grain" width="11" height="7" patternUnits="userSpaceOnUse">
+    <path d="M1 1h2m4 3h3M3 6h1" fill="none" stroke="#a86cc4" stroke-width=".7" opacity=".55"/>
+    <path d="M5 2h3M1 4h1" fill="none" stroke="#250c31" stroke-width="1" opacity=".7"/>
+  </pattern>
+  <pattern id="wood-grain" width="117" height="16" patternUnits="userSpaceOnUse">
+    <path d="M-5 2Q30 -1 61 3T125 2M0 5Q25 7 52 5T120 6M-5 11Q46 8 79 11T120 10M12 14H61" stroke="#bfbdab" stroke-width=".55" opacity=".13" fill="none"/>
+  </pattern>
+
+  <g id="impression">
+    <g transform="rotate(-9 266 505)" filter="url(#stamp-roughness)" fill="url(#ink)">
+      <rect x="51" y="431" width="430" height="144" rx="8" fill="none" stroke="#662483" stroke-width="8"/>
+      <rect x="61" y="441" width="410" height="124" rx="2" fill="none" stroke="#662483" stroke-width="2.2"/>
+      <path d="M78 464H170V468H78ZM362 464H454V468H362Z"/>
+      <path d="M78 473H170V475H78ZM362 473H454V475H362Z"/>
+      <text x="266" y="482" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="900" letter-spacing="3.8" textLength="168" lengthAdjust="spacingAndGlyphs" stroke="#662483" stroke-width="1">ZOALS</text>
+      <text x="266" y="551" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="73" font-weight="900" letter-spacing="-2.5" textLength="379" lengthAdjust="spacingAndGlyphs" stroke="#662483" stroke-width="1.8">VORIG JAAR</text>
+    </g>
+    <g fill="#662483" opacity=".65" transform="rotate(-9 266 505)">
+      <circle cx="49" cy="517" r="1.6"/><circle cx="83" cy="580" r="1.1"/>
+      <circle cx="91" cy="581" r=".8"/><circle cx="480" cy="473" r="1.4"/>
+      <circle cx="487" cy="453" r="1.3"/><circle cx="448" cy="577" r="1"/>
+      <path d="M76 426l26 .2-15 1.7-8-.6ZM378 579l17-.4-9 1.5Z"/>
+    </g>
+  </g>
+
+  <g id="stamp-object">
+    <g transform="translate(0 -8) rotate(13 309 307)">
+      <path d="M119 336H510V356Q510 365 502 365H128Q119 365 119 356Z" fill="#141410"/>
+      <rect x="121" y="349" width="387" height="15" rx="3" fill="url(#rubber-red)"/>
+      <rect x="122" y="350" width="385" height="13" rx="2" fill="url(#rubber-grain)"/>
+      <path d="M126 363H505" stroke="#250c31" stroke-width="2"/>
+      <path d="M130 365l10 .2m7-.4h17m6 .3h8m10-.2h45m6 .4h5m8-.5h37m9 .2h87m7 .2h24m8-.2h53m6 0h17" fill="none" stroke="#7b2f9c" stroke-width="2"/>
+      <rect x="114" y="334" width="401" height="17" rx="4" fill="#25261f"/>
+      <rect x="115" y="338" width="399" height="10" rx="2" fill="#10110e"/>
+      <path d="M119 346H509" stroke="#57564c" stroke-width="1" opacity=".6"/>
+      <path d="M107 293Q107 286 113 279L139 257Q145 252 156 252H467Q478 252 485 257L515 279Q521 283 521 291V327Q521 340 508 340H120Q107 340 107 327Z" fill="#121310"/>
+      <path d="M109 290Q109 284 117 278L141 258Q147 254 157 254H466Q477 254 484 259L514 280Q520 285 519 291L500 304H125Z" fill="url(#base-top)"/>
+      <path d="M131 280L154 263H469L492 280Z" fill="#46473e" opacity=".18"/>
+      <path d="M116 281L142 259Q149 254 160 254H461" fill="none" stroke="#75766b" stroke-width="1.25" opacity=".55"/>
+      <path d="M109 292Q109 283 121 283H506Q519 283 519 293V329Q519 338 507 338H120Q109 338 109 327Z" fill="url(#base-front)"/>
+      <rect x="109" y="285" width="410" height="51" rx="9" fill="url(#base-gloss)"/>
+      <rect x="110" y="289" width="408" height="43" rx="8" fill="url(#wood-grain)"/>
+      <path d="M123 286H505" stroke="#797a6f" stroke-width="1.4" opacity=".5"/>
+      <path d="M116 332Q120 335 128 335H505Q511 335 514 331" fill="none" stroke="#55554d" stroke-width=".9" opacity=".47"/>
+      <path d="M117 292V323" stroke="#838479" stroke-width="2.7" stroke-linecap="round" opacity=".25"/>
+      <path d="M131 298H218M420 324H483M189 309H252" stroke="#bbbaad" stroke-width=".5" opacity=".13"/>
+      <ellipse cx="314" cy="273" rx="117" ry="15" fill="#000" opacity=".8" filter="url(#fine-shadow)"/>
+      <ellipse cx="313" cy="265" rx="101" ry="19" fill="#080906"/>
+      <path d="M214 256Q215 269 225 273Q312 288 402 273Q413 269 413 256V250H214Z" fill="url(#rim-shine)"/>
+      <ellipse cx="313.5" cy="251" rx="99.5" ry="20" fill="#252620"/>
+      <ellipse cx="313.5" cy="249" rx="94" ry="15" fill="#12130f" stroke="#505149" stroke-width="1.2"/>
+      <path d="M222 250Q231 236 248 230Q267 222 270 206C275 176 270 151 253 129Q230 97 231 75C232 32 267 15 311 15C356 15 392 33 394 74Q395 101 373 130C356 153 353 181 358 205Q361 222 380 230Q396 237 405 250Q404 264 314 265Q225 264 222 250Z" fill="url(#handle-black)"/>
+      <path d="M270 201C275 175 269 151 253 129Q230 97 231 75C232 32 267 15 311 15C356 15 392 33 394 74Q395 101 373 130C360 146 354 165 354 185Q319 161 270 201Z" fill="url(#knob-shine)"/>
+      <path d="M245 51Q260 22 307 21Q339 19 361 33Q333 24 310 28Q263 32 251 65Q242 87 259 117Q230 86 245 51Z" fill="url(#window-shine)" opacity=".85"/>
+      <path d="M270 35Q296 24 316 27Q292 32 281 41Q263 54 261 78Q257 56 270 35Z" fill="#eeeee1" opacity=".27" filter="url(#soft-handle)"/>
+      <path d="M250 54Q260 37 276 33Q263 40 256 58L252 74L246 74Q245 64 250 54Z" fill="#eeeeea" opacity=".39"/>
+      <path d="M247 80H255Q257 99 266 111Q251 100 247 80Z" fill="#d3d5ca" opacity=".13"/>
+      <path d="M355 36Q380 51 380 78Q381 98 363 126Q344 156 348 195Q336 170 345 143C352 120 369 104 369 77Q369 51 355 36Z" fill="#070805" opacity=".57" filter="url(#soft-handle)"/>
+      <path d="M377 43Q397 70 385 97Q378 115 366 130Q388 91 385 71Q384 59 377 43Z" fill="#a5a59b" opacity=".28"/>
+      <path d="M269 145Q288 178 280 205Q276 225 250 239Q266 222 270 206Q276 178 269 145Z" fill="#84867b" opacity=".36" filter="url(#soft-handle)"/>
+      <path d="M283 155Q290 174 288 201Q286 226 267 242Q281 221 282 199Q283 171 279 156Z" fill="#b0b0a5" opacity=".12"/>
+      <path d="M356 170Q356 216 370 226Q395 240 397 250Q369 240 357 224Q348 209 356 170Z" fill="#4a4b43" opacity=".44"/>
+      <path d="M244 241Q264 251 313 251Q366 251 385 241" stroke="#5d5e54" fill="none" stroke-width="1" opacity=".5"/>
+      <path d="M224 250Q226 262 314 263Q400 262 404 250" stroke="#080906" fill="none" stroke-width="3"/>
+      <path d="M217 258Q229 276 314 276Q397 276 410 258" stroke="#72736a" fill="none" stroke-width="1" opacity=".57"/>
+      <path d="M238 269Q265 275 295 274" stroke="#c3c4b8" fill="none" stroke-width="1.35" opacity=".32"/>
+      <path d="M257 52l5-3m-12 26 1-3m105-38 2 2m-87 88 4 5m86 9 2-4m-90 83 3-4" fill="none" stroke="#d3d5c8" opacity=".22" stroke-width=".8"/>
+    </g>
+  </g>
+
+  <symbol id="full-stamp" viewBox="0 0 600 625">
+    <use href="#impression"/>
+    <ellipse cx="310" cy="413" rx="194" ry="23" transform="rotate(10 310 413)" fill="#41372a" opacity=".17" filter="url(#blur-shadow)"/>
+    <use href="#stamp-object"/>
+  </symbol>
+
+  <g id="envelope">
+    <rect x="0" y="0" width="176" height="111" rx="4" fill="url(#envelope-paper)"/>
+    <path d="M1 3L88 71 175 3" fill="#d6cdb9"/>
+    <path d="M0 109L69 51Q87 36 105 51L176 109" fill="#e1d8c6"/>
+    <path d="M1 109L73 56Q88 45 103 56L175 109" fill="#f3edde"/>
+    <path d="M1 1L80 60Q88 66 96 60L175 1Z" fill="#fffdf3"/>
+    <path d="M1 1L80 60Q88 66 96 60L175 1" stroke="#d7cebb" fill="none" stroke-width="1"/>
+    <path d="M4 109H172" stroke="#fdf9f0" stroke-width="1"/>
+  </g>
+</defs>
+</svg>
+<header style="background:#f3f3f5"><div class="w kop"><span>Sherlock</span><small>Voorstel, niet online</small></div></header>
+<main>
+<section class="hero" style="background:#f3f3f5"><div class="w two"><div><h1>De teller loopt. Ook als er <em>niemand</em> belt.</h1><p class="lead">Bij Google Ads betaal je per klik. Weet jij welke klikken klant werden?</p><div class="knoppen"><a class="b" href="#gesprek">Vraag een gesprek aan</a><a class="link" href="#vragen">Eerst vijf vragen</a></div></div><img class="meter" src="img/db72bda4dc.webp" alt="Een groene taximeter waarvan de cijfers doorlopen"></div></section>
+<section class="donker"><div class="w two"><h2>Stel dat je accountant rapporteerde zoals je Google Ads-bureau.</h2><img class="foto" src="img/9111be4fb1.webp" alt="Een groene map met een jaarrekening. Er staat alleen: er zijn veel facturen verstuurd. Met een duim omhoog."></div></section>
+<section class="groen" id="vragen"><div class="w two"><div><h2>We stellen de vervelende vragen.</h2><p class="lead">Vijf stuks. Niets opzoeken.</p></div><div class="kaart" id="kaart" aria-live="polite"></div></div></section>
+<section class="paars"><div class="w two"><img class="tek" src="img/c531ed28f0.webp" alt="Tekening: munten gaan in een machine, Sherlock stuurt bij, telefoontjes en mails komen eruit"><div><h2>Je spreekt met wie het <em>werk</em> doet.</h2><p class="lead" style="max-width:40ch">Onze specialisten zetten je campagnes zelf op, sturen ze bij en leggen je uit waarom.</p><p class="lead" style="max-width:40ch">Eerst kijken we of je metingen kloppen. Pas daarna gaat er eventueel budget bij.</p><p class="lead" style="max-width:40ch">Je account en je cijfers blijven van jou. Ook als je weggaat.</p></div></div></section>
+<section><div class="w"><div class="zegt" style="margin-top:0;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"><blockquote>“Wat ons vorige bureau op een jaar tijd niet in orde kreeg, heb jij op een week gefixt.”<cite>Een klant, over zijn vorige bureau</cite></blockquote><blockquote>“Dat waren allemaal kinderen. Daar kreeg ik niks gedaan.”<cite>Een klant, over zijn vorige bureau</cite></blockquote></div></div></section>
+<section class="donker" id="gesprek"><div class="w two"><div><h2>Wij bouwen ook onze eigen bedrijven.</h2><p class="lead">Daar gaat het over ons eigen geld. Dan word je vanzelf vervelend.</p><img class="tek onder" src="img/4d8c548b55.webp" alt="Tekening: Sherlock bouwt aan een zaak"></div><form id="f"><textarea id="v" hidden></textarea><p class="lead" style="color:inherit;margin:0">Een gesprek van dertig minuten. Je vraagt het aan op onze site.</p><a class="b" href="https://www.sherlockseo.com/nl/contact/">Vraag een gesprek aan</a><p id="ok" role="status" hidden></p></form></div></section>
+</main>
+<section class="ads"><div class="w"><h2>De advertenties</h2><div class="gad"><small>Gesponsord · sherlockseo.com</small><b>Google Ads laten beheren | Je account blijft van jou</b>Welke zoekwoorden brachten vorige maand een klant op? Stel je bureau eens vijf vragen.</div><p>Andere koppen: Google Ads-specialist nodig? · Wie werkt er in je account? · Eerst meten, dan pas budget · Spreek met wie het werk doet<br>Andere tekst: Je spreekt met de specialist die je campagnes zelf beheert. Je account blijft van jou.</p><div class="m"><article><p class="t"><b>Sherlock</b>Bij Google Ads betaal je voor elke klik. Ook voor die van gisteren, waar niemand van terugbelde.</p><div class="beeld meterad"><strong>De teller loopt. Ook als er niemand belt.</strong><img class="vulfoto" src="img/db72bda4dc.webp" alt=""></div><p class="k">Stel eerst vijf vragen</p></article><article><p class="t"><b>Sherlock</b>Je jaarrekening is klaar. Je krijgt een duim omhoog.</p><div class="beeld donker"><strong class="wit" style="font-size:25px">Stel dat je accountant werkte zoals je Google Ads-bureau.</strong><img class="vulfoto" src="img/9111be4fb1.webp" alt=""></div><p class="k">Stel de vervelende vragen</p></article><article><p class="t"><b>Sherlock</b>Een vraag voor je volgende overleg. Kijk even hoe lang het stil blijft.</p><div class="beeld groen"><strong class="groot" style="font-size:44px">Van wie is het account?</strong><strong style="font-size:24px">Als je morgen weggaat.</strong></div><p class="k">Bekijk de andere vier vragen</p></article><article><p class="t"><b>Sherlock</b>Je weet precies hoeveel er elke maand in je Google Ads gaat.</p><div class="beeld paars"><strong class="wit">En wat komt er aan de andere kant uit?</strong><img class="tekad" src="img/c531ed28f0.webp" alt=""></div><p class="k">Stel eerst vijf vragen</p></article><article><p class="t"><b>Sherlock</b>Iemand klikt op je advertentie. Drie weken later belt er een klant. Is dat dezelfde?</p><div class="beeld donker"><strong class="wit">Van klik tot kassa.</strong><img class="tekad" src="img/ce3d4d5edb.webp" alt=""></div><p class="k">Weet jij het?</p></article><article><p class="t"><b>Sherlock</b>Een klant, over het bureau dat hij voor ons had.</p><div class="beeld paars"><strong class="wit cit">“Wat ons vorige bureau op een jaar tijd niet in orde kreeg, heb jij op een week gefixt.”</strong></div><p class="k">Vraag een gesprek aan</p></article></div></div></section>
+<script>{const $=i=>document.getElementById(i);
+
+const Q=["Welke zoekwoorden brachten vorige maand een klant op?","Hoeveel betaal je voor klikken op je eigen bedrijfsnaam?","Telt een telefoontje mee als resultaat?","Wie heeft er vorige maand echt in je account gewerkt?","Van wie is het account als je morgen weggaat?"],K=$('kaart');let a=[];
+const st=(x,y)=>`<svg viewBox="0 0 440 150" role="img" aria-label="${x} ${y}"><g transform="rotate(-4 220 75)" filter="url(#stamp-roughness)" fill="#662483"><rect x="22" y="20" width="396" height="110" rx="8" fill="none" stroke="#662483" stroke-width="7"/><text x="220" y="62" text-anchor="middle" font-family="Arial" font-size="27" font-weight="900" letter-spacing="3">${x}</text><text x="220" y="112" text-anchor="middle" font-family="Arial" font-size="42" font-weight="900" textLength="350" lengthAdjust="spacingAndGlyphs">${y}</text></g></svg>`;
+const tel=()=>`<div class="teller" role="img" aria-label="${a.length} van 5 beantwoord">${Q.map((_,i)=>`<i class="${a[i]===undefined?'':a[i]?'ja':'nee'}"></i>`).join('')}</div>`;
+const teken=f=>{const n=a.length;if(n<5){K.innerHTML=tel()+`<p class="vraag" tabindex="-1">${Q[n]}</p><div class="kies"><button data-a="1">Dat weet ik</button><button data-a="0">Ongeveer</button><button data-a="0">Geen idee</button></div>`;K.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{a.push(b.dataset.a==='1');teken(1)})}
+else{const j=a.filter(Boolean).length,o=Q.filter((_,i)=>!a[i]);K.innerHTML=tel()+`<div class="uitslag" tabindex="-1">${j===5?st('VIJF OP VIJF','BLIJF ZITTEN'):st(j+' OP 5','EERST NAVRAGEN')}<p>${j===5?'Je hebt een goed bureau. Hou het.':'Stel de rest eerst aan je bureau. Krijg je een helder antwoord, dan zit je goed. Zo niet, dan weet je ons te vinden.'}</p></div><div class="knoppen" style="margin:0">${j<5?'<a class="b" href="#gesprek">Neem ze mee naar het gesprek</a>':''}<button class="link" style="background:none;border:0;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:0" id="op">Opnieuw</button></div>`;if(o.length)$('v').value='Hier wil ik het over hebben:\n'+o.join('\n');else $('v').value='';$('op').onclick=()=>{a=[];$('v').value='';teken(1)}}
+if(f)K.querySelector('[tabindex]').focus({preventScroll:true})};teken();
+$('f').onsubmit=e=>{e.preventDefault();$('ok').hidden=false};
+}</script></body></html>

@@ -1,6 +1,6 @@
 # EventOnline plan: bron van waarheid
 
-`index.html` is de enige bron van het plan en de stand van zaken (basis: de artifact van Emile; laatste update 6/12/2026: november-cijfers, crawl 3/12, leveranciersspoor, takenlijst webmaster en stand van het plan op 6/12).
+`index.html` is de enige bron van het plan en de stand van zaken (basis: de artifact van Emile; laatste update 14/12/2026: oorzaak B1 bijgesteld en Ticket 1 in uitvoering, indexatiedrempel afgesproken (configureerbaar, ≥ 3 lokale aanbieders), kaart locatie-subcategorieën en filters, missies 2027 herwerkt (Focus / Versnellen / Voorsprong)).
 Preview: https://eventonline-plan.preview.sherlockseo.com (statisch, noindex).
 
 ## Werkwijze
